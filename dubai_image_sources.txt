@@ -1,0 +1,4 @@
+SHALIM — Dubai imagery source notes
+
+Dubai-specific photography in this build is sourced from Pexels URLs already selected for the Dubai Collection concept.
+The website source keeps these images remote for this version.
