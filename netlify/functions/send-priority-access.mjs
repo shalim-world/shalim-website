@@ -278,8 +278,22 @@ export default async (req) => {
     collection: escapeHtml(collection.ownerLabel),
   };
 
-  const ownerText = `NEW SHALIM PRIORITY ACCESS REGISTRATION\n\nName: ${name}\nEmail: ${email}\nCollection: ${collection.ownerLabel}\nCountry: ${country || "—"}\nPreferred language: ${preferredLanguage || "—"}\nProfile: ${profile || "—"}`;
-  const ownerHtml = `<div style="font-family:Arial,sans-serif;line-height:1.6;color:#171717;max-width:640px;margin:auto"><h2 style="margin-bottom:20px">New SHALIM Priority Access registration</h2><p><strong>Name:</strong> ${safe.name}<br><strong>Email:</strong> ${safe.email}<br><strong>Collection:</strong> ${safe.collection}<br><strong>Country:</strong> ${safe.country}<br><strong>Preferred language:</strong> ${safe.preferredLanguage}<br><strong>Profile:</strong> ${safe.profile}</p></div>`;
+  // profile, UTM parameters and referrer are not fields on the HubSpot form
+  // (checked 14 Dec 2026). They stay in the notification email and the browser only.
+  const attributionKeys = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
+  const attribution = attributionKeys
+    .map((key) => [key, String(body[key] || "").trim()])
+    .filter(([, value]) => value);
+  const referrer = String(body.referrer || "").trim();
+  const attributionText = attribution.length || referrer
+    ? `\n\nLanding attribution (not sent to HubSpot)\n${attribution.map(([key, value]) => `${key}: ${value}`).join("\n")}${referrer ? `\nreferrer: ${referrer}` : ""}`
+    : "";
+  const attributionHtml = attribution.length || referrer
+    ? `<p><strong>Landing attribution (not sent to HubSpot)</strong><br>${attribution.map(([key, value]) => `<strong>${escapeHtml(key)}:</strong> ${escapeHtml(value)}`).join("<br>")}${referrer ? `<br><strong>referrer:</strong> ${escapeHtml(referrer)}` : ""}</p>`
+    : "";
+
+  const ownerText = `NEW SHALIM PRIORITY ACCESS REGISTRATION\n\nName: ${name}\nEmail: ${email}\nCollection: ${collection.ownerLabel}\nCountry: ${country || "—"}\nPreferred language: ${preferredLanguage || "—"}\nProfile: ${profile || "—"}${attributionText}`;
+  const ownerHtml = `<div style="font-family:Arial,sans-serif;line-height:1.6;color:#171717;max-width:640px;margin:auto"><h2 style="margin-bottom:20px">New SHALIM Priority Access registration</h2><p><strong>Name:</strong> ${safe.name}<br><strong>Email:</strong> ${safe.email}<br><strong>Collection:</strong> ${safe.collection}<br><strong>Country:</strong> ${safe.country}<br><strong>Preferred language:</strong> ${safe.preferredLanguage}<br><strong>Profile:</strong> ${safe.profile}</p>${attributionHtml}</div>`;
   const confirmation = confirmationCopy(name, language, collectionInterest);
 
   try {

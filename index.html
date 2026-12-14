@@ -8,12 +8,49 @@
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 </script>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
-<title>SHALIM — Immersive Collections</title>
-<meta content="SHALIM creates small-group immersive Collections around the world, connecting art, artists, culture and human connection. Upcoming Collections: Dubai, later in 2027 with dates to be announced, and Madrid, 17–23 May 2027." name="description"/>
+<title>SHALIM — The Madrid Collection, 17–23 May 2027</title>
+<meta content="SHALIM creates small-group immersive Collections around the world, connecting art, artists, culture and human connection. Upcoming Collections: Madrid, 17–23 May 2027, and Dubai, later in 2027 with dates to be announced." name="description"/>
 <meta content="#080a0a" name="theme-color"/>
-<meta content="SHALIM — Immersive Collections" property="og:title"/>
-<meta content="Discover the world through art. Upcoming Collections: Dubai · Later in 2027 · Dates to be announced · Madrid · 17–23 May 2027." property="og:description"/>
+<meta content="SHALIM — The Madrid Collection, 17–23 May 2027" property="og:title"/>
+<meta content="Discover the world through art. Upcoming Collections: Madrid · 17–23 May 2027 · Dubai · Later in 2027 · Dates to be announced." property="og:description"/>
 <meta content="website" property="og:type"/>
+<link rel="canonical" href="https://shalim.world/"/>
+<link rel="alternate" hreflang="en" href="https://shalim.world/"/>
+<link rel="alternate" hreflang="es" href="https://shalim.world/es/"/>
+<link rel="alternate" hreflang="x-default" href="https://shalim.world/"/>
+<meta content="https://shalim.world/" property="og:url"/>
+<meta content="https://shalim.world/assets/og-share.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="SHALIM — The Madrid Collection, 17–23 May 2027" name="twitter:title"/>
+<meta content="Upcoming Collections: Madrid, 17–23 May 2027, and Dubai, later in 2027 with dates to be announced." name="twitter:description"/>
+<meta content="https://shalim.world/assets/og-share.jpg" name="twitter:image"/>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="/icon-32.png" sizes="32x32"/>
+<link rel="icon" type="image/svg+xml" href="/icon.svg"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"SHALIM","url":"https://shalim.world","email":"hello@shalim.world","logo":"https://shalim.world/assets/shalim-logo-static.png","sameAs":["https://www.instagram.com/shalimworld/"]},{"@type":"Event","name":"The Madrid Collection","startDate":"2027-05-17","endDate":"2027-05-23","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","location":{"@type":"Place","name":"Madrid","address":{"@type":"PostalAddress","addressLocality":"Madrid","addressCountry":"ES"}},"maximumAttendeeCapacity":15,"description":"The Madrid Collection, 17–23 May 2027. A maximum of 15 guests.","organizer":{"@type":"Organization","name":"SHALIM","url":"https://shalim.world"},"url":"https://shalim.world/madrid"}]}
+</script>
+<script>
+(function(){
+  var map={madrid:'madrid',dubai:'dubai','priority-access':'reserve',privacy:'privacy',philosophy:'philosophy',about:'about',faq:'faq',cookies:'cookies',legal:'legal',terms:'terms',contact:'contact',collaborate:'collaborate'};
+  var heroes={home:'/assets/opt/hero-1600.webp',madrid:'/assets/opt/madrid-hero-hq-1600.webp',dubai:'/assets/opt/pexels-36260007-1600.webp'};
+  var p=location.pathname||'/';
+  if(p==='/es'||p.indexOf('/es/')===0){document.documentElement.lang='es'; p=p.replace(/^\/es/,'')||'/';}
+  p=p.replace(/\/+$/,'')||'/';
+  var seg=p.replace(/^\//,'').split('/')[0];
+  var boot=p==='/'?'home':(map[seg]||'home');
+  document.documentElement.dataset.boot=boot;
+  var hero=heroes[boot]||heroes.home;
+  var l=document.createElement('link');
+  l.rel='preload'; l.as='image'; l.href=hero; l.type='image/webp';
+  l.setAttribute('fetchpriority','high');
+  document.head.appendChild(l);
+})();
+</script>
+
 <style>:root{
   --bg:#080a0a; --bg2:#0c0f0e; --ink:#f4eee3; --muted:#c9c0b1;
   --gold:#c9952b; --gold2:#eacb67; --line:rgba(201,149,43,.34); --panel:#0d100f;
@@ -23,7 +60,7 @@ if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 a{color:inherit;text-decoration:none} img{max-width:100%;display:block} button,input,select,textarea{font:inherit}
 ::selection{background:var(--gold);color:#111}
 .container{width:min(var(--max),calc(100% - 48px));margin:auto}.section{padding:86px 0;border-top:1px solid var(--line);position:relative;overflow:hidden}.section.compact{padding:58px 0}.kicker{color:var(--gold2);letter-spacing:.16em;text-transform:uppercase;font-weight:700;font-size:.77rem}.display{font-family:var(--serif);font-weight:400;letter-spacing:-.035em;line-height:.98}.display-xl{font-size:clamp(3rem,7vw,6.8rem)}.display-lg{font-size:clamp(2.6rem,5vw,5rem)}.display-md{font-size:clamp(2rem,3.5vw,3.6rem)}.gold{color:var(--gold2)}.muted{color:var(--muted)}.lead{font-size:clamp(1.02rem,1.25vw,1.22rem);max-width:650px}.fine{font-size:.88rem;color:#a99f91}.grid{display:grid;gap:24px}.two{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.four{grid-template-columns:repeat(4,minmax(0,1fr))}.five{grid-template-columns:repeat(5,minmax(0,1fr))}.six{grid-template-columns:repeat(6,minmax(0,1fr))}
-.nav-wrap{position:sticky;top:0;z-index:60;background:rgba(6,8,8,.84);backdrop-filter:blur(15px);border-bottom:1px solid rgba(216,164,66,.16)}.nav{height:74px;display:flex;align-items:center;gap:28px}.brand{font-family:var(--serif);font-size:2.15rem;letter-spacing:.08em;color:var(--gold2);line-height:.78;min-width:175px}.brand small{display:block;font:700 .55rem/1 var(--sans);letter-spacing:.25em;margin-top:8px}.nav-links{display:flex;align-items:center;gap:28px;margin-left:auto;font-size:.79rem;letter-spacing:.07em;text-transform:uppercase}.nav-links a.active,.nav-links a:hover{color:var(--gold2)}.lang{display:flex;gap:9px;color:#aaa}.lang button{border:0;background:transparent;color:inherit;padding:3px;cursor:pointer}.lang button.active{color:var(--gold2)}.menu-btn{display:none;margin-left:auto;border:1px solid var(--line);background:#111;color:#fff;border-radius:999px;width:42px;height:42px;font-size:1.2rem}
+.nav-wrap{position:sticky;top:0;z-index:60;background:rgba(6,8,8,.84);backdrop-filter:blur(15px);border-bottom:1px solid rgba(216,164,66,.16)}.nav{height:74px;display:flex;align-items:center;gap:28px}.brand{font-family:var(--serif);font-size:2.15rem;letter-spacing:.08em;color:var(--gold2);line-height:.78;min-width:175px}.brand small{display:block;font:700 .55rem/1 var(--sans);letter-spacing:.25em;margin-top:8px}.nav-links{display:flex;align-items:center;gap:28px;margin-left:auto;font-size:.79rem;letter-spacing:.07em;text-transform:uppercase}.nav-links a.active,.nav-links a:hover{color:var(--gold2)}.lang{display:flex;gap:9px;color:#c9c0b1}.lang button{border:0;background:transparent;color:inherit;padding:3px;cursor:pointer}.lang button.active{color:var(--gold2)}.menu-btn{display:none;margin-left:auto;border:1px solid var(--line);background:#111;color:#fff;border-radius:999px;width:42px;height:42px;font-size:1.2rem}
 .btn{display:inline-flex;align-items:center;gap:14px;padding:14px 20px;border:1px solid var(--gold);text-transform:uppercase;letter-spacing:.06em;font-size:.78rem;font-weight:750;transition:.2s}.btn:hover{transform:translateY(-1px);background:rgba(239,194,58,.10)}.btn.primary{background:linear-gradient(90deg,#c88e18 0%,#e7bd32 22%,#f0e688 50%,#e7bd32 78%,#c88e18 100%);color:#171008;border-color:transparent}.btn.primary:hover{background:linear-gradient(90deg,#d59b22 0%,#efc947 24%,#f6ec9a 50%,#efc947 76%,#d59b22 100%)}.btn.disabled{opacity:.45;pointer-events:none}
 .hero{min-height:660px;display:flex;align-items:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:#070909}.hero .bg{position:absolute;inset:0;background-position:center;background-size:cover;filter:saturate(.88) contrast(1.05)}.hero .bg:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,6,6,.98) 0%,rgba(4,6,6,.88) 33%,rgba(4,6,6,.28) 68%,rgba(4,6,6,.38) 100%),linear-gradient(0deg,rgba(4,6,6,.4),transparent 55%)}.hero-content{position:relative;z-index:2;padding:90px 0;max-width:610px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.facts{display:flex;gap:24px;flex-wrap:wrap;margin:25px 0;font-size:.9rem}.facts span{display:flex;align-items:center;gap:8px;color:#eee}.facts i{color:var(--gold2);font-style:normal}.estela{position:absolute;z-index:3;left:-4%;right:-4%;bottom:-12px;height:120px;pointer-events:none;opacity:.9}.estela svg{width:100%;height:100%}.glow{filter:drop-shadow(0 0 10px rgba(243,231,132,.95))}
 .tile{border:1px solid var(--line);background:var(--panel);overflow:hidden;min-height:210px;position:relative}.tile img{width:100%;height:180px;object-fit:cover;filter:saturate(.8) contrast(1.05)}.tile .cap{padding:16px 16px 18px}.tile .cap strong{display:block;color:var(--gold2);font-size:.82rem;letter-spacing:.04em;text-transform:uppercase}.tile .cap span{color:#d7d0c5;font-size:.92rem}.photo-card{min-height:330px;position:relative;overflow:hidden;border:1px solid var(--line);background:#111}.photo-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.photo-card:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,8,8,.92),rgba(6,8,8,.06) 70%)}.photo-card .overlay{position:absolute;z-index:2;left:24px;right:24px;bottom:22px}.photo-card .overlay h3{font-family:var(--serif);font-size:1.5rem;margin:0 0 4px}.photo-card .overlay p{margin:0;color:#ddd}
@@ -3434,15 +3471,40 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 
 [data-route="dubai"] img{display:block;max-width:100%}
 .home-dubai-feature .image{background-position:center 52%}
+
+.skip-link{position:absolute;left:12px;top:-48px;z-index:200;background:#eacb67;color:#171008;padding:10px 14px;font-weight:700}
+.skip-link:focus{top:12px}
+:focus-visible{outline:2px solid #eacb67;outline-offset:3px}
+.menu-btn:focus-visible,.lang button:focus-visible,.nav-drop-toggle:focus-visible,.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #eacb67;outline-offset:3px}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+html[data-boot]:not([data-boot="home"]) [data-route="home"]{display:none!important}
+html[data-boot="madrid"] [data-route="madrid"],
+html[data-boot="dubai"] [data-route="dubai"],
+html[data-boot="reserve"] [data-route="reserve"],
+html[data-boot="privacy"] [data-route="privacy"],
+html[data-boot="philosophy"] [data-route="philosophy"],
+html[data-boot="about"] [data-route="about"],
+html[data-boot="faq"] [data-route="faq"],
+html[data-boot="cookies"] [data-route="cookies"],
+html[data-boot="legal"] [data-route="legal"],
+html[data-boot="terms"] [data-route="terms"],
+html[data-boot="contact"] [data-route="contact"],
+html[data-boot="collaborate"] [data-route="collaborate"]{display:block!important}
+html[data-boot="madrid"] [data-route="madrid"] .bg{background-image:url("/assets/opt/madrid-hero-hq-1600.webp")}
+html[data-boot="dubai"] [data-route="dubai"] .bg{background-image:url("/assets/opt/pexels-36260007-1600.webp")}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#content">Skip to content</a>
 <div class="nav-wrap">
 <div class="container nav">
-<a class="brand brand-logo-link" href="#home" aria-label="SHALIM"><img class="brand-logo" src="assets/shalim-logo-static.png" alt="SHALIM"/></a>
-<button aria-label="Menu" data-en-aria-label="Menu" data-es-aria-label="Menú" class="menu-btn">☰</button>
-<nav class="nav-links">
-<a data-en="Home" data-es="Inicio" href="#home">Home</a>
+<a class="brand brand-logo-link" href="/" aria-label="SHALIM"><img class="brand-logo" src="/assets/shalim-logo-static.png" alt="SHALIM" width="830" height="280"/></a>
+<button aria-controls="site-nav" aria-expanded="false" aria-label="Menu" data-en-aria-label="Menu" data-es-aria-label="Menú" class="menu-btn" type="button">☰</button>
+<nav class="nav-links" id="site-nav">
+<a data-en="Home" data-es="Inicio" href="/">Home</a>
 
 <div class="nav-dropdown collections-dropdown">
   <button class="nav-drop-toggle" type="button" aria-expanded="false" data-en="Collections" data-es="Collections">
@@ -3450,19 +3512,19 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
     <i aria-hidden="true">⌄</i>
   </button>
   <div class="nav-drop-menu" role="menu">
-    <a href="#dubai" role="menuitem">
-      <span data-en="The Dubai Collection" data-es="The Dubai Collection">The Dubai Collection</span>
-    </a>
-    <a href="#madrid" role="menuitem">
+    <a href="/madrid" role="menuitem">
       <span data-en="The Madrid Collection" data-es="The Madrid Collection">The Madrid Collection</span>
+    </a>
+    <a href="/dubai" role="menuitem">
+      <span data-en="The Dubai Collection" data-es="The Dubai Collection">The Dubai Collection</span>
     </a>
   </div>
 </div>
 
-<a data-en="Philosophy" data-es="Filosofía" href="#philosophy">Philosophy</a>
-<a data-en="About" data-es="Sobre SHALIM" href="#about">About</a>
-<a data-en="FAQ" data-es="Preguntas frecuentes" href="#faq">FAQ</a>
-<a data-en="Priority Access" data-es="Acceso prioritario" href="#reserve">Priority Access</a>
+<a data-en="Philosophy" data-es="Filosofía" href="/philosophy">Philosophy</a>
+<a data-en="About" data-es="Sobre SHALIM" href="/about">About</a>
+<a data-en="FAQ" data-es="Preguntas frecuentes" href="/faq">FAQ</a>
+<a data-en="Priority Access" data-es="Acceso prioritario" href="/priority-access">Priority Access</a>
 </nav>
 <div class="lang">
 <button data-lang="en">EN</button>
@@ -3471,14 +3533,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 </div>
 </div>
 </div>
-<main class="route" data-route="home">
+<main class="route" data-route="home" id="content">
 <section class="hero hero-cinematic">
-<div class="bg" data-parallax style="background-image:url('assets/hero.webp')">
+<div class="bg" data-parallax style="background-image:url('/assets/opt/hero-1600.webp')">
 </div>
 <div class="container hero-content">
 <h1 class="display display-xl hero-title" data-en-html="<span class='hero-line hero-line-one'>Discover the world</span><span class='hero-line hero-line-two'>through <span class='gold'>art.</span></span>" data-es-html="<span class='hero-line hero-line-one'>Descubre el mundo</span><span class='hero-line hero-line-two'>a través del <span class='gold'>arte.</span></span>"><span class="hero-line hero-line-one">Discover the world</span><span class="hero-line hero-line-two">through <span class="gold">art.</span></span></h1>
 <p class="lead muted" data-en="Small-group journeys into the creative heart of a city — through its art, its artists and the experiences that bring people together." data-es="Viajes en grupos pequeños al corazón creativo de una ciudad — a través de su arte, sus artistas y las experiencias que unen a las personas.">Small-group journeys into the creative heart of a city — through its art, its artists and the experiences that bring people together.</p>
-<p class="home-edition gold" data-en="Upcoming Collections: Dubai · Later in 2027 · Dates to be announced · Madrid · 17–23 May 2027" data-es="Próximas Collections: Dubái · Más adelante en 2027 · Fechas por anunciar · Madrid · 17–23 mayo 2027">Upcoming Collections: Dubai · Later in 2027 · Dates to be announced · Madrid · 17–23 May 2027</p><div class="hero-actions"><a class="btn primary" data-en="Explore The Dubai Collection" data-es="Explora The Dubai Collection" href="#dubai">Explore The Dubai Collection</a>
+<p class="home-edition gold" data-en="Upcoming Collections: Madrid · 17–23 May 2027 · Dubai · Later in 2027 · Dates to be announced" data-es="Próximas Collections: Madrid · 17–23 mayo 2027 · Dubái · Más adelante en 2027 · Fechas por anunciar">Upcoming Collections: Madrid · 17–23 May 2027 · Dubai · Later in 2027 · Dates to be announced</p><div class="hero-actions"><a class="btn primary" data-en="Explore The Madrid Collection" data-es="Explora The Madrid Collection" href="/madrid">Explore The Madrid Collection</a>
 <a class="btn" data-en="Discover SHALIM" data-es="Descubre SHALIM" href="#what">Discover SHALIM</a>
 </div>
 </div>
@@ -3529,35 +3591,35 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 </div>
 <div class="grid five home-intro-grid" style="margin-top:34px">
 <div class="tile">
-<img decoding="async" loading="lazy" src="assets/masterclass.webp"/>
+<picture><source type="image/avif" srcset="/assets/opt/masterclass-640.avif 640w, /assets/opt/masterclass-1024.avif 1024w, /assets/opt/masterclass-1122.avif 1122w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/masterclass-640.webp 640w, /assets/opt/masterclass-1024.webp 1024w, /assets/opt/masterclass-1122.webp 1122w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Masterclasses" data-en-alt="Masterclasses" data-es-alt="Masterclasses" decoding="async" height="1402" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/masterclass-1024.webp" srcset="/assets/opt/masterclass-640.webp 640w, /assets/opt/masterclass-1024.webp 1024w, /assets/opt/masterclass-1122.webp 1122w" width="1122"/></picture>
 <div class="cap">
 <strong data-en="Masterclasses" data-es="Masterclasses">Masterclasses</strong>
 <span data-en="with artists" data-es="con artistas">with artists</span>
 </div>
 </div>
 <div class="tile">
-<img decoding="async" loading="lazy" src="assets/conversations.webp"/>
+<picture><source type="image/avif" srcset="/assets/opt/conversations-640.avif 640w, /assets/opt/conversations-1024.avif 1024w, /assets/opt/conversations-1122.avif 1122w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/conversations-640.webp 640w, /assets/opt/conversations-1024.webp 1024w, /assets/opt/conversations-1122.webp 1122w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Conversations" data-en-alt="Conversations" data-es-alt="Conversaciones" decoding="async" height="1402" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/conversations-1024.webp" srcset="/assets/opt/conversations-640.webp 640w, /assets/opt/conversations-1024.webp 1024w, /assets/opt/conversations-1122.webp 1122w" width="1122"/></picture>
 <div class="cap">
 <strong data-en="Conversations" data-es="Conversaciones">Conversations</strong>
 <span data-en="that inspire" data-es="que inspiran">that inspire</span>
 </div>
 </div>
 <div class="tile">
-<img decoding="async" loading="lazy" src="assets/scenic-experiences.webp"/>
+<picture><source type="image/avif" srcset="/assets/opt/scenic-experiences-640.avif 640w, /assets/opt/scenic-experiences-1024.avif 1024w, /assets/opt/scenic-experiences-1448.avif 1448w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/scenic-experiences-640.webp 640w, /assets/opt/scenic-experiences-1024.webp 1024w, /assets/opt/scenic-experiences-1448.webp 1448w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Scenic experiences" data-en-alt="Scenic experiences" data-es-alt="Experiencias escénicas" decoding="async" height="1086" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/scenic-experiences-1024.webp" srcset="/assets/opt/scenic-experiences-640.webp 640w, /assets/opt/scenic-experiences-1024.webp 1024w, /assets/opt/scenic-experiences-1448.webp 1448w" width="1448"/></picture>
 <div class="cap">
 <strong data-en="Scenic experiences" data-es="Experiencias escénicas">Scenic experiences</strong>
 <span data-en="live art" data-es="arte en vivo">live art</span>
 </div>
 </div>
 <div class="tile">
-<img decoding="async" loading="lazy" src="assets/dinner.webp"/>
+<picture><source type="image/avif" srcset="/assets/opt/dinner-640.avif 640w, /assets/opt/dinner-1024.avif 1024w, /assets/opt/dinner-1122.avif 1122w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/dinner-640.webp 640w, /assets/opt/dinner-1024.webp 1024w, /assets/opt/dinner-1122.webp 1122w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Gastronomy" data-en-alt="Gastronomy" data-es-alt="Gastronomía" decoding="async" height="1402" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/dinner-1024.webp" srcset="/assets/opt/dinner-640.webp 640w, /assets/opt/dinner-1024.webp 1024w, /assets/opt/dinner-1122.webp 1122w" width="1122"/></picture>
 <div class="cap">
 <strong data-en="Gastronomy" data-es="Gastronomía">Gastronomy</strong>
 <span data-en="and special moments" data-es="y momentos especiales">and special moments</span>
 </div>
 </div>
 <div class="tile">
-<img decoding="async" loading="lazy" src="assets/gallery.webp"/>
+<picture><source type="image/avif" srcset="/assets/opt/gallery-640.avif 640w, /assets/opt/gallery-1024.avif 1024w, /assets/opt/gallery-1122.avif 1122w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/gallery-640.webp 640w, /assets/opt/gallery-1024.webp 1024w, /assets/opt/gallery-1122.webp 1122w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Culture" data-en-alt="Culture" data-es-alt="Cultura" decoding="async" height="1402" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/gallery-1024.webp" srcset="/assets/opt/gallery-640.webp 640w, /assets/opt/gallery-1024.webp 1024w, /assets/opt/gallery-1122.webp 1122w" width="1122"/></picture>
 <div class="cap">
 <strong data-en="Culture" data-es="Cultura">Culture</strong>
 <span data-en="and exploration" data-es="y exploración">and exploration</span>
@@ -3594,28 +3656,28 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 <h2 class="display display-md" data-en="Curated around art, city and human connection." data-es="Creada en torno al arte, la ciudad y la conexión humana.">Curated around art, city and human connection.</h2>
 <div class="grid four home-living-grid" style="margin-top:30px">
 <div class="photo-card">
-<img decoding="async" loading="lazy" src="assets/movement-artistic.webp"/>
+<picture><source type="image/avif" srcset="/assets/opt/movement-artistic-640.avif 640w, /assets/opt/movement-artistic-1024.avif 1024w, /assets/opt/movement-artistic-1448.avif 1448w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/movement-artistic-640.webp 640w, /assets/opt/movement-artistic-1024.webp 1024w, /assets/opt/movement-artistic-1448.webp 1448w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Movement" data-en-alt="Movement" data-es-alt="Movimiento" decoding="async" height="1086" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/movement-artistic-1024.webp" srcset="/assets/opt/movement-artistic-640.webp 640w, /assets/opt/movement-artistic-1024.webp 1024w, /assets/opt/movement-artistic-1448.webp 1448w" width="1448"/></picture>
 <div class="overlay">
 <h3 data-en="Movement" data-es="Movimiento">Movement</h3>
 <p data-en="Masterclasses with artists" data-es="Masterclasses con artistas">Masterclasses with artists</p>
 </div>
 </div>
 <div class="photo-card">
-<img decoding="async" loading="lazy" src="assets/performance.webp"/>
+<picture><source type="image/avif" srcset="/assets/opt/performance-640.avif 640w, /assets/opt/performance-1024.avif 1024w, /assets/opt/performance-1122.avif 1122w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/performance-640.webp 640w, /assets/opt/performance-1024.webp 1024w, /assets/opt/performance-1122.webp 1122w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Performance" data-en-alt="Performance" data-es-alt="Escena" decoding="async" height="1402" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/performance-1024.webp" srcset="/assets/opt/performance-640.webp 640w, /assets/opt/performance-1024.webp 1024w, /assets/opt/performance-1122.webp 1122w" width="1122"/></picture>
 <div class="overlay">
 <h3 data-en="Performance" data-es="Escena">Performance</h3>
 <p data-en="Live artistic experiences" data-es="Experiencias artísticas en vivo">Live artistic experiences</p>
 </div>
 </div>
 <div class="photo-card">
-<img decoding="async" loading="lazy" src="assets/city-culture.webp"/>
+<picture><source type="image/avif" srcset="/assets/opt/city-culture-640.avif 640w, /assets/opt/city-culture-1024.avif 1024w, /assets/opt/city-culture-1448.avif 1448w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/city-culture-640.webp 640w, /assets/opt/city-culture-1024.webp 1024w, /assets/opt/city-culture-1448.webp 1448w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="City &amp; culture" data-en-alt="City &amp; culture" data-es-alt="Ciudad y cultura" decoding="async" height="1086" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/city-culture-1024.webp" srcset="/assets/opt/city-culture-640.webp 640w, /assets/opt/city-culture-1024.webp 1024w, /assets/opt/city-culture-1448.webp 1448w" width="1448"/></picture>
 <div class="overlay">
 <h3 data-en="City &amp; culture" data-es="Ciudad y cultura">City &amp; culture</h3>
 <p data-en="Neighborhoods, history, local identity" data-es="Barrios, historia, identidad local">Neighborhoods, history, local identity</p>
 </div>
 </div>
 <div class="photo-card">
-<img decoding="async" loading="lazy" src="assets/connection.webp"/>
+<picture><source type="image/avif" srcset="/assets/opt/connection-640.avif 640w, /assets/opt/connection-1024.avif 1024w, /assets/opt/connection-1600.avif 1600w, /assets/opt/connection-1672.avif 1672w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/connection-640.webp 640w, /assets/opt/connection-1024.webp 1024w, /assets/opt/connection-1600.webp 1600w, /assets/opt/connection-1672.webp 1672w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Human connection" data-en-alt="Human connection" data-es-alt="Conexión humana" decoding="async" height="941" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/connection-1024.webp" srcset="/assets/opt/connection-640.webp 640w, /assets/opt/connection-1024.webp 1024w, /assets/opt/connection-1600.webp 1600w, /assets/opt/connection-1672.webp 1672w" width="1672"/></picture>
 <div class="overlay">
 <h3 data-en="Human connection" data-es="Conexión humana">Human connection</h3>
 <p data-en="Conversation, community, shared moments" data-es="Conversación, comunidad, momentos compartidos">Conversation, community, shared moments</p>
@@ -3635,24 +3697,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 </div>
 </div>
 </section>
-<section class="split reverse reveal home-madrid-feature home-dubai-feature">
-<div class="image" style="background-image:url('https://images.pexels.com/photos/36260007/pexels-photo-36260007.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800')">
-</div>
-<div class="copy">
-<div class="kicker" data-en="Upcoming Collection" data-es="Próxima Collection">Upcoming Collection</div>
-<h2 class="display display-lg">The Dubai Collection</h2>
-<div class="facts">
-<span>◉ Dubai</span>
-<span data-en="▣ Later in 2027 · Dates to be announced" data-es="▣ Más adelante en 2027 · Fechas por anunciar">▣ Later in 2027 · Dates to be announced</span>
-<span data-en="◌ 7 days · 6 nights" data-es="◌ 7 días · 6 noches">◌ 7 days · 6 nights</span>
-<span data-en="♧ Max 15" data-es="♧ Máx. 15">♧ Max 15</span>
-</div>
-<p class="lead muted" data-en="Heritage · Contemporary Art · Performance · Culture · Connection · The Reveal" data-es="Heritage · Arte contemporáneo · Performance · Cultura · Conexión · The Reveal">Heritage · Contemporary Art · Performance · Culture · Connection · The Reveal</p>
-<div>
-<a class="btn primary" data-en="Discover Dubai" data-es="Descubre Dubái" href="#dubai">Discover Dubai</a>
-</div>
-</div>
-</section>
 <section class="split reveal home-madrid-feature">
 <div class="copy">
 <div class="kicker" data-en="Upcoming Collection" data-es="Próxima Collection">Upcoming Collection</div>
@@ -3665,10 +3709,28 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 </div>
 <p class="lead muted">Dance · Performing Arts · Culture · Creators · Connection · The Reveal</p>
 <div>
-<a class="btn primary" data-en="Discover Madrid" data-es="Descubre Madrid" href="#madrid">Discover Madrid</a>
+<a class="btn primary" data-en="Discover Madrid" data-es="Descubre Madrid" href="/madrid">Discover Madrid</a>
 </div>
 </div>
-<div class="image" style="background-image:url('assets/madrid.webp')">
+<div class="image" data-bg="/assets/opt/madrid-1600.webp" data-bg-avif="/assets/opt/madrid-1600.avif">
+</div>
+</section>
+<section class="split reverse reveal home-madrid-feature home-dubai-feature">
+<div class="image" data-bg="/assets/opt/pexels-36260007-1600.webp" data-bg-avif="/assets/opt/pexels-36260007-1600.avif">
+</div>
+<div class="copy">
+<div class="kicker" data-en="Upcoming Collection" data-es="Próxima Collection">Upcoming Collection</div>
+<h2 class="display display-lg">The Dubai Collection</h2>
+<div class="facts">
+<span>◉ Dubai</span>
+<span data-en="▣ Later in 2027 · Dates to be announced" data-es="▣ Más adelante en 2027 · Fechas por anunciar">▣ Later in 2027 · Dates to be announced</span>
+<span data-en="◌ 7 days · 6 nights" data-es="◌ 7 días · 6 noches">◌ 7 days · 6 nights</span>
+<span data-en="♧ Max 15" data-es="♧ Máx. 15">♧ Max 15</span>
+</div>
+<p class="lead muted" data-en="Heritage · Contemporary Art · Performance · Culture · Connection · The Reveal" data-es="Heritage · Arte contemporáneo · Performance · Cultura · Conexión · The Reveal">Heritage · Contemporary Art · Performance · Culture · Connection · The Reveal</p>
+<div>
+<a class="btn" data-en="Discover Dubai" data-es="Descubre Dubái" href="/dubai">Discover Dubai</a>
+</div>
 </div>
 </section>
 <section class="section compact reveal home-trace">
@@ -3699,20 +3761,20 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 </div>
 </section>
 <section class="split reverse reveal home-ending">
-<div class="image" style="background-image:url('assets/ending.webp')">
+<div class="image" data-bg="/assets/opt/ending-1024.webp" data-bg-avif="/assets/opt/ending-1024.avif">
 </div>
 <div class="copy">
 <h2 class="display display-md" data-en="This is only the beginning." data-es="Esto es solo el comienzo.">This is only the beginning.</h2>
 <p class="lead muted" data-en="New cities. New artists. New stories to live." data-es="Nuevas ciudades. Nuevos artistas. Nuevas historias por vivir.">New cities. New artists. New stories to live.</p>
 <div>
-<a class="btn primary" data-en="Discover our Collections" data-es="Descubre nuestras Collections" href="#madrid">Discover our Collections</a>
+<a class="btn primary" data-en="Discover our Collections" data-es="Descubre nuestras Collections" href="/madrid">Discover our Collections</a>
 </div>
 </div>
 </section>
 </main>
 <main class="route" data-route="dubai">
 <section class="hero madrid-hero dubai-hero">
-<div class="bg" data-parallax="" style="background-image:url('https://images.pexels.com/photos/36260007/pexels-photo-36260007.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2200')">
+<div class="bg" data-parallax="" data-bg="/assets/opt/pexels-36260007-1600.webp" data-bg-avif="/assets/opt/pexels-36260007-1600.avif">
 </div>
 <div class="container hero-content">
 <div class="kicker" data-en="Collection" data-es="Collection">Collection</div>
@@ -3726,7 +3788,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 <span data-en="◎ International Collection" data-es="◎ Collection internacional">◎ International Collection</span>
 </div>
 <div class="hero-actions">
-<a class="btn primary" data-en="View booking details" data-es="Consulta los detalles de reserva" href="#reserve">View booking details</a>
+<a class="btn primary" data-en="View booking details" data-es="Consulta los detalles de reserva" href="/priority-access">View booking details</a>
 <a class="btn" data-en="View itinerary" data-es="Ver itinerario" href="#dubai-itinerary">View itinerary</a>
 </div>
 </div>
@@ -3749,42 +3811,42 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 <h2 class="display display-md" data-en="A city of contrasts, experienced from within." data-es="Una ciudad de contrastes, vivida desde dentro.">A city of contrasts, experienced from within.</h2>
 <div class="grid three" style="margin-top:28px">
 <div class="photo-card">
-<img decoding="async" loading="lazy" src="https://images.pexels.com/photos/35793537/pexels-photo-35793537.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200"/>
+<picture><source type="image/avif" srcset="/assets/opt/pexels-35793537-640.avif 640w, /assets/opt/pexels-35793537-1024.avif 1024w, /assets/opt/pexels-35793537-1600.avif 1600w, /assets/opt/pexels-35793537-1920.avif 1920w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/pexels-35793537-640.webp 640w, /assets/opt/pexels-35793537-1024.webp 1024w, /assets/opt/pexels-35793537-1600.webp 1600w, /assets/opt/pexels-35793537-1920.webp 1920w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Heritage &amp; culture" data-en-alt="Heritage &amp; culture" data-es-alt="Herencia y cultura" decoding="async" height="2667" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/pexels-35793537-1024.webp" srcset="/assets/opt/pexels-35793537-640.webp 640w, /assets/opt/pexels-35793537-1024.webp 1024w, /assets/opt/pexels-35793537-1600.webp 1600w, /assets/opt/pexels-35793537-1920.webp 1920w" width="2000"/></picture>
 <div class="overlay">
 <h3 data-en="Heritage &amp; culture" data-es="Herencia y cultura">Heritage &amp; culture</h3>
 <p data-en="Al Fahidi, Emirati stories and cultural exchange" data-es="Al Fahidi, historias emiratíes e intercambio cultural">Al Fahidi, Emirati stories and cultural exchange</p>
 </div>
 </div>
 <div class="photo-card">
-<img decoding="async" loading="lazy" src="https://images.pexels.com/photos/38812580/pexels-photo-38812580.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200"/>
+<picture><source type="image/avif" srcset="/assets/opt/pexels-38812580-640.avif 640w, /assets/opt/pexels-38812580-1024.avif 1024w, /assets/opt/pexels-38812580-1600.avif 1600w, /assets/opt/pexels-38812580-1920.avif 1920w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/pexels-38812580-640.webp 640w, /assets/opt/pexels-38812580-1024.webp 1024w, /assets/opt/pexels-38812580-1600.webp 1600w, /assets/opt/pexels-38812580-1920.webp 1920w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Artist encounters" data-en-alt="Artist encounters" data-es-alt="Encuentros con artistas" decoding="async" height="1333" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/pexels-38812580-1024.webp" srcset="/assets/opt/pexels-38812580-640.webp 640w, /assets/opt/pexels-38812580-1024.webp 1024w, /assets/opt/pexels-38812580-1600.webp 1600w, /assets/opt/pexels-38812580-1920.webp 1920w" width="2000"/></picture>
 <div class="overlay">
 <h3 data-en="Artist encounters" data-es="Encuentros con artistas">Artist encounters</h3>
 <p data-en="performers, creators and contemporary voices" data-es="performers, creadores y voces contemporáneas">performers, creators and contemporary voices</p>
 </div>
 </div>
 <div class="photo-card">
-<img decoding="async" loading="lazy" src="https://images.pexels.com/photos/35665790/pexels-photo-35665790.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200"/>
+<picture><source type="image/avif" srcset="/assets/opt/pexels-35665790-640.avif 640w, /assets/opt/pexels-35665790-1024.avif 1024w, /assets/opt/pexels-35665790-1600.avif 1600w, /assets/opt/pexels-35665790-1920.avif 1920w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/pexels-35665790-640.webp 640w, /assets/opt/pexels-35665790-1024.webp 1024w, /assets/opt/pexels-35665790-1600.webp 1600w, /assets/opt/pexels-35665790-1920.webp 1920w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Dubai after dark" data-en-alt="Dubai after dark" data-es-alt="Dubái de noche" decoding="async" height="3000" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/pexels-35665790-1024.webp" srcset="/assets/opt/pexels-35665790-640.webp 640w, /assets/opt/pexels-35665790-1024.webp 1024w, /assets/opt/pexels-35665790-1600.webp 1600w, /assets/opt/pexels-35665790-1920.webp 1920w" width="2000"/></picture>
 <div class="overlay">
 <h3 data-en="Dubai after dark" data-es="Dubái de noche">Dubai after dark</h3>
 <p data-en="immersive performance, skyline and city energy" data-es="performance inmersiva, skyline y energía urbana">immersive performance, skyline and city energy</p>
 </div>
 </div>
 <div class="photo-card">
-<img decoding="async" loading="lazy" src="https://images.pexels.com/photos/6427704/pexels-photo-6427704.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200"/>
+<picture><source type="image/avif" srcset="/assets/opt/pexels-6427704-640.avif 640w, /assets/opt/pexels-6427704-1024.avif 1024w, /assets/opt/pexels-6427704-1600.avif 1600w, /assets/opt/pexels-6427704-1920.avif 1920w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/pexels-6427704-640.webp 640w, /assets/opt/pexels-6427704-1024.webp 1024w, /assets/opt/pexels-6427704-1600.webp 1600w, /assets/opt/pexels-6427704-1920.webp 1920w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Hospitality &amp; connection" data-en-alt="Hospitality &amp; connection" data-es-alt="Hospitalidad y conexión" decoding="async" height="1333" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/pexels-6427704-1024.webp" srcset="/assets/opt/pexels-6427704-640.webp 640w, /assets/opt/pexels-6427704-1024.webp 1024w, /assets/opt/pexels-6427704-1600.webp 1600w, /assets/opt/pexels-6427704-1920.webp 1920w" width="2000"/></picture>
 <div class="overlay">
 <h3 data-en="Hospitality &amp; connection" data-es="Hospitalidad y conexión">Hospitality &amp; connection</h3>
 <p data-en="shared tables, rooftops and real conversation" data-es="mesas compartidas, rooftops y conversaciones reales">shared tables, rooftops and real conversation</p>
 </div>
 </div>
 <div class="photo-card">
-<img decoding="async" loading="lazy" src="https://images.pexels.com/photos/28448971/pexels-photo-28448971.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200"/>
+<picture><source type="image/avif" srcset="/assets/opt/pexels-28448971-640.avif 640w, /assets/opt/pexels-28448971-1024.avif 1024w, /assets/opt/pexels-28448971-1600.avif 1600w, /assets/opt/pexels-28448971-1920.avif 1920w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/pexels-28448971-640.webp 640w, /assets/opt/pexels-28448971-1024.webp 1024w, /assets/opt/pexels-28448971-1600.webp 1600w, /assets/opt/pexels-28448971-1920.webp 1920w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Desert &amp; story" data-en-alt="Desert &amp; story" data-es-alt="Desierto e historia" decoding="async" height="1333" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/pexels-28448971-1024.webp" srcset="/assets/opt/pexels-28448971-640.webp 640w, /assets/opt/pexels-28448971-1024.webp 1024w, /assets/opt/pexels-28448971-1600.webp 1600w, /assets/opt/pexels-28448971-1920.webp 1920w" width="2000"/></picture>
 <div class="overlay">
 <h3 data-en="Desert &amp; story" data-es="Desierto e historia">Desert &amp; story</h3>
 <p data-en="space, sunset, hospitality and reflection" data-es="espacio, atardecer, hospitalidad y reflexión">space, sunset, hospitality and reflection</p>
 </div>
 </div>
 <div class="photo-card">
-<img decoding="async" loading="lazy" src="https://images.pexels.com/photos/30554306/pexels-photo-30554306.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200"/>
+<picture><source type="image/avif" srcset="/assets/opt/pexels-30554306-640.avif 640w, /assets/opt/pexels-30554306-1024.avif 1024w, /assets/opt/pexels-30554306-1600.avif 1600w, /assets/opt/pexels-30554306-1920.avif 1920w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/pexels-30554306-640.webp 640w, /assets/opt/pexels-30554306-1024.webp 1024w, /assets/opt/pexels-30554306-1600.webp 1600w, /assets/opt/pexels-30554306-1920.webp 1920w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Shared creation" data-en-alt="Shared creation" data-es-alt="Creación compartida" decoding="async" height="1333" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/pexels-30554306-1024.webp" srcset="/assets/opt/pexels-30554306-640.webp 640w, /assets/opt/pexels-30554306-1024.webp 1024w, /assets/opt/pexels-30554306-1600.webp 1600w, /assets/opt/pexels-30554306-1920.webp 1920w" width="2000"/></picture>
 <div class="overlay">
 <h3 data-en="Shared creation" data-es="Creación compartida">Shared creation</h3>
 <p data-en="movement, music, expression and group connection" data-es="movimiento, música, expresión y conexión de grupo">movement, music, expression and group connection</p>
@@ -3817,7 +3879,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 </button>
 <div class="acc-body">
 <p data-en="A cultural immersion in old Dubai, Emirati storytelling and a creative encounter connecting tradition with the city today." data-es="Una inmersión cultural en el Dubái histórico, storytelling emiratí y un encuentro creativo que conecta tradición con la ciudad actual.">A cultural immersion in old Dubai, Emirati storytelling and a creative encounter.</p>
-<img alt="Al Fahidi Historical District in Dubai" class="day-photo" decoding="async" loading="lazy" src="https://images.pexels.com/photos/35793537/pexels-photo-35793537.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1500"/>
+<picture><source type="image/avif" srcset="/assets/opt/pexels-35793537-640.avif 640w, /assets/opt/pexels-35793537-1024.avif 1024w, /assets/opt/pexels-35793537-1600.avif 1600w, /assets/opt/pexels-35793537-1920.avif 1920w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/pexels-35793537-640.webp 640w, /assets/opt/pexels-35793537-1024.webp 1024w, /assets/opt/pexels-35793537-1600.webp 1600w, /assets/opt/pexels-35793537-1920.webp 1920w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="A cultural immersion in old Dubai, Emirati storytelling and a creative encounter connecting tradition with the city today." data-en-alt="A cultural immersion in old Dubai, Emirati storytelling and a creative encounter connecting tradition with the city today." data-es-alt="Una inmersión cultural en el Dubái histórico, storytelling emiratí y un encuentro creativo que conecta tradición con la ciudad actual." decoding="async" height="2667" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/pexels-35793537-1024.webp" srcset="/assets/opt/pexels-35793537-640.webp 640w, /assets/opt/pexels-35793537-1024.webp 1024w, /assets/opt/pexels-35793537-1600.webp 1600w, /assets/opt/pexels-35793537-1920.webp 1920w" width="2000"/></picture>
 <p class="fine" data-en="Emotional arc: Curiosity + context" data-es="Arco emocional: Curiosidad + contexto">Emotional arc: Curiosity + context</p>
 </div>
 </div>
@@ -3895,7 +3957,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 </div>
 </div>
 </section>
-<section class="reveal-banner madrid-reveal" style="background-image:url('https://images.pexels.com/photos/28448971/pexels-photo-28448971.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1900')">
+<section class="reveal-banner madrid-reveal" data-bg="/assets/opt/pexels-28448971-1600.webp" data-bg-avif="/assets/opt/pexels-28448971-1600.avif">
 <div class="container copy">
 <div class="kicker">The Reveal</div>
 <h2 class="display display-lg" data-en="A final moment shaped by everything that came before." data-es="Un momento final construido con todo lo vivido antes.">A final moment shaped by everything that came before.</h2>
@@ -3928,7 +3990,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 <div class="btn disabled" data-en="To be announced" data-es="Próximamente">To be announced</div>
 <p class="muted" data-en="Our Dubai hotel partner will be announced shortly. Accommodation is not included in the Collection price and will be booked separately by each guest." data-es="Nuestro hotel partner en Dubái se anunciará próximamente. El alojamiento no está incluido en el precio de la Collection y será reservado por separado por cada participante." style="margin-top:22px">Our Dubai hotel partner will be announced shortly.</p>
 </div>
-<img decoding="async" loading="lazy" src="https://images.pexels.com/photos/38518982/pexels-photo-38518982.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1400"/>
+<picture><source type="image/avif" srcset="/assets/opt/pexels-38518982-640.avif 640w, /assets/opt/pexels-38518982-1024.avif 1024w, /assets/opt/pexels-38518982-1600.avif 1600w, /assets/opt/pexels-38518982-1920.avif 1920w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/pexels-38518982-640.webp 640w, /assets/opt/pexels-38518982-1024.webp 1024w, /assets/opt/pexels-38518982-1600.webp 1600w, /assets/opt/pexels-38518982-1920.webp 1920w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="What&#x27;s included" data-en-alt="What&#x27;s included" data-es-alt="Qué incluye" decoding="async" height="1331" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/pexels-38518982-1024.webp" srcset="/assets/opt/pexels-38518982-640.webp 640w, /assets/opt/pexels-38518982-1024.webp 1024w, /assets/opt/pexels-38518982-1600.webp 1600w, /assets/opt/pexels-38518982-1920.webp 1920w" width="2000"/></picture>
 </div>
 </div>
 </section>
@@ -3962,20 +4024,20 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 </div>
 </section>
 <section class="split reveal madrid-closing">
-<div class="image" style="background-image:url('https://images.pexels.com/photos/30554306/pexels-photo-30554306.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1900')">
+<div class="image" data-bg="/assets/opt/pexels-30554306-1600.webp" data-bg-avif="/assets/opt/pexels-30554306-1600.avif">
 </div>
 <div class="copy">
 <h2 class="display display-md" data-en="Dubai will be the setting. What stays with you will be yours." data-es="Dubái será el escenario. Lo que permanezca contigo será tuyo.">Dubai will be the setting. What stays with you will be yours.</h2>
 <p class="muted" data-en="Pricing is being finalized. Confirmed collaborators and programme details will be announced progressively." data-es="El precio se está cerrando. Los colaboradores confirmados y los detalles del programa se anunciarán progresivamente.">Pricing is being finalized.</p>
 <div>
-<a class="btn primary" data-en="Register for Priority Access" data-es="Regístrate en Priority Access" href="#reserve">Register for Priority Access</a>
+<a class="btn primary" data-en="Register for Priority Access" data-es="Regístrate en Priority Access" href="/priority-access">Register for Priority Access</a>
 </div>
 </div>
 </section>
 </main>
 <main class="route" data-route="madrid">
 <section class="hero madrid-hero">
-<div class="bg" data-parallax style="background-image:url('assets/madrid-hero-hq.png')">
+<div class="bg" data-parallax data-bg="/assets/opt/madrid-hero-hq-1600.webp" data-bg-avif="/assets/opt/madrid-hero-hq-1600.avif">
 </div>
 <div class="container hero-content">
 <div class="kicker" data-en="Collection" data-es="Collection">Collection</div>
@@ -3989,7 +4051,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 <span data-en="◎ International Collection" data-es="◎ Collection internacional">◎ International Collection</span>
 </div>
 <div class="hero-actions">
-<a class="btn primary" data-en="Join Priority Access" data-es="Únete al Acceso prioritario" href="#reserve">Join Priority Access</a>
+<a class="btn primary" data-en="Join Priority Access" data-es="Únete al Acceso prioritario" href="/priority-access">Join Priority Access</a>
 <a class="btn" data-en="View itinerary" data-es="Ver itinerario" href="#itinerary">View itinerary</a>
 </div>
 </div>
@@ -4016,42 +4078,42 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 <h2 class="display display-md" data-en="A week designed from the inside out." data-es="Una semana diseñada desde dentro.">A week designed from the inside out.</h2>
 <div class="grid three" style="margin-top:28px">
 <div class="photo-card">
-<img decoding="async" loading="lazy" src="assets/madrid-masterclass-hq.png"/>
+<picture><source type="image/avif" srcset="/assets/opt/madrid-masterclass-hq-640.avif 640w, /assets/opt/madrid-masterclass-hq-1024.avif 1024w, /assets/opt/madrid-masterclass-hq-1448.avif 1448w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/madrid-masterclass-hq-640.webp 640w, /assets/opt/madrid-masterclass-hq-1024.webp 1024w, /assets/opt/madrid-masterclass-hq-1448.webp 1448w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Dance masterclasses" data-en-alt="Dance masterclasses" data-es-alt="Masterclasses de baile" decoding="async" height="1086" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/madrid-masterclass-hq-1024.webp" srcset="/assets/opt/madrid-masterclass-hq-640.webp 640w, /assets/opt/madrid-masterclass-hq-1024.webp 1024w, /assets/opt/madrid-masterclass-hq-1448.webp 1448w" width="1448"/></picture>
 <div class="overlay">
 <h3 data-en="Dance masterclasses" data-es="Masterclasses de baile">Dance masterclasses</h3>
 <p data-en="with invited artists" data-es="con artistas invitados">with invited artists</p>
 </div>
 </div>
 <div class="photo-card">
-<img decoding="async" loading="lazy" src="assets/madrid-creators-hq.png"/>
+<picture><source type="image/avif" srcset="/assets/opt/madrid-creators-hq-640.avif 640w, /assets/opt/madrid-creators-hq-1024.avif 1024w, /assets/opt/madrid-creators-hq-1448.avif 1448w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/madrid-creators-hq-640.webp 640w, /assets/opt/madrid-creators-hq-1024.webp 1024w, /assets/opt/madrid-creators-hq-1448.webp 1448w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Creator encounters" data-en-alt="Creator encounters" data-es-alt="Encuentros con creadores" decoding="async" height="1086" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/madrid-creators-hq-1024.webp" srcset="/assets/opt/madrid-creators-hq-640.webp 640w, /assets/opt/madrid-creators-hq-1024.webp 1024w, /assets/opt/madrid-creators-hq-1448.webp 1448w" width="1448"/></picture>
 <div class="overlay">
 <h3 data-en="Creator encounters" data-es="Encuentros con creadores">Creator encounters</h3>
 <p data-en="real conversations and access" data-es="conversaciones y acceso real">real conversations and access</p>
 </div>
 </div>
 <div class="photo-card">
-<img decoding="async" loading="lazy" src="assets/madrid-city-hq.png"/>
+<picture><source type="image/avif" srcset="/assets/opt/madrid-city-hq-640.avif 640w, /assets/opt/madrid-city-hq-1024.avif 1024w, /assets/opt/madrid-city-hq-1448.avif 1448w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/madrid-city-hq-640.webp 640w, /assets/opt/madrid-city-hq-1024.webp 1024w, /assets/opt/madrid-city-hq-1448.webp 1448w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Madrid from within" data-en-alt="Madrid from within" data-es-alt="Madrid desde dentro" decoding="async" height="1086" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/madrid-city-hq-1024.webp" srcset="/assets/opt/madrid-city-hq-640.webp 640w, /assets/opt/madrid-city-hq-1024.webp 1024w, /assets/opt/madrid-city-hq-1448.webp 1448w" width="1448"/></picture>
 <div class="overlay">
 <h3 data-en="Madrid from within" data-es="Madrid desde dentro">Madrid from within</h3>
 <p data-en="city, neighborhoods and cultural spaces" data-es="ciudad, barrios y espacios culturales">city, neighborhoods and cultural spaces</p>
 </div>
 </div>
 <div class="photo-card">
-<img decoding="async" loading="lazy" src="assets/madrid-gastronomy-hq.png"/>
+<picture><source type="image/avif" srcset="/assets/opt/madrid-gastronomy-hq-640.avif 640w, /assets/opt/madrid-gastronomy-hq-1024.avif 1024w, /assets/opt/madrid-gastronomy-hq-1448.avif 1448w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/madrid-gastronomy-hq-640.webp 640w, /assets/opt/madrid-gastronomy-hq-1024.webp 1024w, /assets/opt/madrid-gastronomy-hq-1448.webp 1448w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Gastronomy &amp; connection" data-en-alt="Gastronomy &amp; connection" data-es-alt="Gastronomía y conexión" decoding="async" height="1086" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/madrid-gastronomy-hq-1024.webp" srcset="/assets/opt/madrid-gastronomy-hq-640.webp 640w, /assets/opt/madrid-gastronomy-hq-1024.webp 1024w, /assets/opt/madrid-gastronomy-hq-1448.webp 1448w" width="1448"/></picture>
 <div class="overlay">
 <h3 data-en="Gastronomy &amp; connection" data-es="Gastronomía y conexión">Gastronomy &amp; connection</h3>
 <p data-en="shared tables and conversation" data-es="mesas compartidas y conversación">shared tables and conversation</p>
 </div>
 </div>
 <div class="photo-card">
-<img decoding="async" loading="lazy" src="assets/madrid-stage-hq.png"/>
+<picture><source type="image/avif" srcset="/assets/opt/madrid-stage-hq-640.avif 640w, /assets/opt/madrid-stage-hq-1024.avif 1024w, /assets/opt/madrid-stage-hq-1448.avif 1448w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/madrid-stage-hq-640.webp 640w, /assets/opt/madrid-stage-hq-1024.webp 1024w, /assets/opt/madrid-stage-hq-1448.webp 1448w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Scenic experiences" data-en-alt="Scenic experiences" data-es-alt="Experiencias escénicas" decoding="async" height="1086" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/madrid-stage-hq-1024.webp" srcset="/assets/opt/madrid-stage-hq-640.webp 640w, /assets/opt/madrid-stage-hq-1024.webp 1024w, /assets/opt/madrid-stage-hq-1448.webp 1448w" width="1448"/></picture>
 <div class="overlay">
 <h3 data-en="Scenic experiences" data-es="Experiencias escénicas">Scenic experiences</h3>
 <p data-en="theatre, music, performance, backstage" data-es="teatro, música, performance, backstage">theatre, music, performance, backstage</p>
 </div>
 </div>
 <div class="photo-card">
-<img decoding="async" loading="lazy" src="assets/madrid-creation-hq.png"/>
+<picture><source type="image/avif" srcset="/assets/opt/madrid-creation-hq-640.avif 640w, /assets/opt/madrid-creation-hq-1024.avif 1024w, /assets/opt/madrid-creation-hq-1448.avif 1448w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/madrid-creation-hq-640.webp 640w, /assets/opt/madrid-creation-hq-1024.webp 1024w, /assets/opt/madrid-creation-hq-1448.webp 1448w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Shared creation" data-en-alt="Shared creation" data-es-alt="Creación compartida" decoding="async" height="1086" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/madrid-creation-hq-1024.webp" srcset="/assets/opt/madrid-creation-hq-640.webp 640w, /assets/opt/madrid-creation-hq-1024.webp 1024w, /assets/opt/madrid-creation-hq-1448.webp 1448w" width="1448"/></picture>
 <div class="overlay">
 <h3 data-en="Shared creation" data-es="Creación compartida">Shared creation</h3>
 <p data-en="movement, expression and group connection" data-es="movimiento, expresión y conexión de grupo">movement, expression and group connection</p>
@@ -4084,7 +4146,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 </button>
 <div class="acc-body">
 <p data-en="First dance masterclass, artistic/cultural immersion and conversation with a creator." data-es="Primera masterclass de baile, inmersión artística/cultural y conversación con un creador.">First dance masterclass, artistic/cultural immersion and conversation with a creator.</p>
-<img alt="Dance masterclass with a choreographer and participants" class="day-photo" decoding="async" loading="lazy" src="assets/madrid-day2-masterclass-unique-hq.png"/>
+<picture><source type="image/avif" srcset="/assets/opt/madrid-day2-masterclass-unique-hq-640.avif 640w, /assets/opt/madrid-day2-masterclass-unique-hq-1024.avif 1024w, /assets/opt/madrid-day2-masterclass-unique-hq-1536.avif 1536w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/madrid-day2-masterclass-unique-hq-640.webp 640w, /assets/opt/madrid-day2-masterclass-unique-hq-1024.webp 1024w, /assets/opt/madrid-day2-masterclass-unique-hq-1536.webp 1536w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="First dance masterclass, artistic/cultural immersion and conversation with a creator." data-en-alt="First dance masterclass, artistic/cultural immersion and conversation with a creator." data-es-alt="Primera masterclass de baile, inmersión artística/cultural y conversación con un creador." decoding="async" height="1024" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/madrid-day2-masterclass-unique-hq-1024.webp" srcset="/assets/opt/madrid-day2-masterclass-unique-hq-640.webp 640w, /assets/opt/madrid-day2-masterclass-unique-hq-1024.webp 1024w, /assets/opt/madrid-day2-masterclass-unique-hq-1536.webp 1536w" width="1536"/></picture>
 <p class="fine" data-en="Emotional arc: Curiosity" data-es="Arco emocional: Curiosidad">Emotional arc: Curiosity</p>
 </div>
 </div>
@@ -4162,7 +4224,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 </div>
 </div>
 </section>
-<section class="reveal-banner" style="background-image:url('assets/madrid-reveal-hq.png')">
+<section class="reveal-banner" data-bg="/assets/opt/madrid-reveal-hq-1600.webp" data-bg-avif="/assets/opt/madrid-reveal-hq-1600.avif">
 <div class="container copy">
 <div class="kicker">The Reveal</div>
 <h2 class="display display-lg" data-en="Some things should not be explained. They should be lived." data-es="Hay cosas que no deben explicarse. Deben vivirse.">Some things should not be explained. They should be lived.</h2>
@@ -4194,7 +4256,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 <div class="btn disabled" data-en="To be announced" data-es="Próximamente">To be announced</div>
 <p class="muted" data-en="We are choosing a handpicked luxury hotel in central Madrid now. Once confirmed, SHALIM participants will receive a direct booking link with a preferred rate agreed with the hotel, making the process simple. Accommodation is not included in the Collection price and is booked and paid separately. Participants are welcome to stay at the selected hotel or choose alternative accommodation if they prefer." data-es="Estamos seleccionando ahora un hotel de lujo elegido cuidadosamente en el centro de Madrid. Una vez confirmado, los participantes de SHALIM recibirán un enlace directo de reserva con una tarifa preferente acordada con el hotel, para que el proceso sea sencillo. El alojamiento no está incluido en el precio de la Collection y se reserva y se paga por separado. Los participantes podrán alojarse en el hotel seleccionado o elegir otro alojamiento si lo prefieren." style="margin-top:22px">We are choosing a handpicked luxury hotel in central Madrid now. Once confirmed, SHALIM participants will receive a direct booking link with a preferred rate agreed with the hotel, making the process simple. Accommodation is not included in the Collection price and is booked and paid separately. Participants are welcome to stay at the selected hotel or choose alternative accommodation if they prefer.</p>
 </div>
-<img decoding="async" loading="lazy" src="assets/madrid-hotel-hq.png"/>
+<picture><source type="image/avif" srcset="/assets/opt/madrid-hotel-hq-640.avif 640w, /assets/opt/madrid-hotel-hq-1024.avif 1024w, /assets/opt/madrid-hotel-hq-1600.avif 1600w, /assets/opt/madrid-hotel-hq-1672.avif 1672w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/madrid-hotel-hq-640.webp 640w, /assets/opt/madrid-hotel-hq-1024.webp 1024w, /assets/opt/madrid-hotel-hq-1600.webp 1600w, /assets/opt/madrid-hotel-hq-1672.webp 1672w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="What&#x27;s included" data-en-alt="What&#x27;s included" data-es-alt="Qué incluye" decoding="async" height="941" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/madrid-hotel-hq-1024.webp" srcset="/assets/opt/madrid-hotel-hq-640.webp 640w, /assets/opt/madrid-hotel-hq-1024.webp 1024w, /assets/opt/madrid-hotel-hq-1600.webp 1600w, /assets/opt/madrid-hotel-hq-1672.webp 1672w" width="1672"/></picture>
 </div>
 </div>
 </section>
@@ -4228,20 +4290,20 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 </div>
 </section>
 <section class="split reveal madrid-closing">
-<div class="image" style="background-image:url('assets/madrid-closing-hq.png')">
+<div class="image" data-bg="/assets/opt/madrid-closing-hq-1122.webp" data-bg-avif="/assets/opt/madrid-closing-hq-1122.avif">
 </div>
 <div class="copy">
 <h2 class="display display-md" data-en="Madrid will be the place. What you live there will be yours." data-es="Madrid será el lugar. Lo que vivas allí será tuyo.">Madrid will be the place. What you live there will be yours.</h2>
 <p class="muted" data-en="Pricing is being finalized. No provisional amount will be published as if it were final." data-es="El precio se está cerrando. No publicaremos una cantidad provisional como si fuera definitiva.">Pricing is being finalized.</p>
 <div>
-<a class="btn primary" data-en="Join Priority Access" data-es="Únete al Acceso prioritario" href="#reserve">Join Priority Access</a>
+<a class="btn primary" data-en="Join Priority Access" data-es="Únete al Acceso prioritario" href="/priority-access">Join Priority Access</a>
 </div>
 </div>
 </section>
 </main>
 <main class="route" data-route="philosophy">
 <section class="hero philosophy-hero">
-<div class="bg" data-parallax style="background-image:url('assets/philosophy-hero-hq.png')">
+<div class="bg" data-parallax data-bg="/assets/opt/philosophy-hero-hq-1536.webp" data-bg-avif="/assets/opt/philosophy-hero-hq-1536.avif">
 </div>
 <div class="container hero-content">
 <div class="kicker" data-en="Philosophy" data-es="Filosofía">Philosophy</div>
@@ -4296,7 +4358,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 <p class="lead gold" data-en="Every SHALIM Collection is a journey into a city — and, in some way, back to yourself." data-es="Cada SHALIM Collection es un viaje hacia una ciudad — y, de algún modo, también de vuelta hacia ti.">Every SHALIM Collection is a journey into a city — and, in some way, back to yourself.</p></div>
 </section>
 <section class="split reveal philosophy-principles">
-<div class="image" style="background-image:url('assets/philosophy-luz-hq.png')">
+<div class="image" data-bg="/assets/opt/philosophy-luz-hq-1536.webp" data-bg-avif="/assets/opt/philosophy-luz-hq-1536.avif">
 </div>
 <div class="copy">
 <div class="kicker">01</div>
@@ -4305,7 +4367,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 </div>
 </section>
 <section class="split reverse reveal philosophy-closing">
-<div class="image" style="background-image:url('assets/philosophy-conexion-hq.png')">
+<div class="image" data-bg="/assets/opt/philosophy-conexion-hq-1122.webp" data-bg-avif="/assets/opt/philosophy-conexion-hq-1122.avif">
 </div>
 <div class="copy">
 <div class="kicker">02</div>
@@ -4314,7 +4376,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 </div>
 </section>
 <section class="split reveal philosophy-connection">
-<div class="image" style="background-image:url('assets/philosophy-alma-hq.png')">
+<div class="image" data-bg="/assets/opt/philosophy-alma-hq-1536.webp" data-bg-avif="/assets/opt/philosophy-alma-hq-1536.avif">
 </div>
 <div class="copy">
 <div class="kicker">03</div>
@@ -4363,21 +4425,21 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 </div>
 </section>
 <section class="split reverse reveal">
-<div class="image" style="background-image:url('assets/philosophy-manifesto-hands-corrected-hq.png')">
+<div class="image" data-bg="/assets/opt/philosophy-manifesto-hands-corrected-hq-1122.webp" data-bg-avif="/assets/opt/philosophy-manifesto-hands-corrected-hq-1122.avif">
 </div>
 <div class="copy">
 <div class="kicker" data-en="Our manifesto" data-es="Nuestro manifiesto">Our manifesto</div>
 <h2 class="display display-md" data-en="You may forget part of the itinerary. You will not forget how it made you feel." data-es="Puede que olvides parte del itinerario. No olvidarás cómo te hizo sentir.">You may forget part of the itinerary. You will not forget how it made you feel.</h2>
 <p class="lead gold" data-en="We don't collect destinations. We collect moments that change the way you see the world." data-es="No coleccionamos destinos. Coleccionamos momentos que cambian tu forma de ver el mundo.">We don't collect destinations. We collect moments that change the way you see the world.</p>
 <div>
-<a class="btn" data-en="Discover our Collections" data-es="Descubre nuestras Collections" href="#madrid">Discover our Collections</a>
+<a class="btn" data-en="Discover our Collections" data-es="Descubre nuestras Collections" href="/madrid">Discover our Collections</a>
 </div>
 </div>
 </section>
 </main>
 <main class="route" data-route="about">
 <section class="hero about-hero">
-<div class="bg" data-parallax style="background-image:url('assets/about-hero-hq.png')">
+<div class="bg" data-parallax data-bg="/assets/opt/about-hero-hq-1448.webp" data-bg-avif="/assets/opt/about-hero-hq-1448.avif">
 </div>
 <div class="container hero-content">
 <div class="kicker" data-en="About SHALIM" data-es="Sobre SHALIM">About SHALIM</div>
@@ -4425,7 +4487,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 </section>
 
 <section class="split reverse reveal about-values">
-<div class="image" style="background-image:url('assets/about-origin-backstage-hq.png')">
+<div class="image" data-bg="/assets/opt/about-origin-backstage-hq-1448.webp" data-bg-avif="/assets/opt/about-origin-backstage-hq-1448.avif">
 </div>
 <div class="copy">
 <div class="kicker" data-en="The origin of SHALIM" data-es="El origen de SHALIM">The origin of SHALIM</div>
@@ -4434,7 +4496,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 </div>
 </section>
 <section class="split reveal about-ribbon-host founder-veronica">
-<div class="image" style="background-image:url('assets/about-director-welcome-unique-hq.png')">
+<div class="image" data-bg="/assets/opt/about-director-welcome-unique-hq-1536.webp" data-bg-avif="/assets/opt/about-director-welcome-unique-hq-1536.avif">
 </div>
 <div class="copy">
 <div class="kicker" data-en="The people behind SHALIM" data-es="Las personas detrás de SHALIM">The people behind SHALIM</div>
@@ -4445,7 +4507,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 </div>
 </section>
 <section class="split reverse reveal about-closing founder-christian">
-<div class="image" style="background-image:url('assets/about-vision-workspace-hq.png')">
+<div class="image" data-bg="/assets/opt/about-vision-workspace-hq-1448.webp" data-bg-avif="/assets/opt/about-vision-workspace-hq-1448.avif">
 </div>
 <div class="copy">
 <div class="kicker" data-en="Operations & structure" data-es="Operaciones y estructura">Operations &amp; structure</div>
@@ -4480,28 +4542,28 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 <h2 class="display display-md" data-en="Curiosity first. Intention in every detail." data-es="Curiosidad primero. Intención en cada detalle.">Curiosity first. Intention in every detail.</h2>
 <div class="grid four" style="margin-top:28px">
 <div class="tile">
-<img decoding="async" loading="lazy" src="assets/about-city-hq.png"/>
+<picture><source type="image/avif" srcset="/assets/opt/about-city-hq-640.avif 640w, /assets/opt/about-city-hq-1024.avif 1024w, /assets/opt/about-city-hq-1448.avif 1448w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/about-city-hq-640.webp 640w, /assets/opt/about-city-hq-1024.webp 1024w, /assets/opt/about-city-hq-1448.webp 1448w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Curiosity first. Intention in every detail." data-en-alt="Curiosity first. Intention in every detail." data-es-alt="Curiosidad primero. Intención en cada detalle." decoding="async" height="1086" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/about-city-hq-1024.webp" srcset="/assets/opt/about-city-hq-640.webp 640w, /assets/opt/about-city-hq-1024.webp 1024w, /assets/opt/about-city-hq-1448.webp 1448w" width="1448"/></picture>
 <div class="cap">
 <strong>01</strong>
 <span data-en="Listen to the city" data-es="Escuchar la ciudad">Listen to the city</span>
 </div>
 </div>
 <div class="tile">
-<img decoding="async" loading="lazy" src="assets/about-creators-hq.png"/>
+<picture><source type="image/avif" srcset="/assets/opt/about-creators-hq-640.avif 640w, /assets/opt/about-creators-hq-1024.avif 1024w, /assets/opt/about-creators-hq-1448.avif 1448w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/about-creators-hq-640.webp 640w, /assets/opt/about-creators-hq-1024.webp 1024w, /assets/opt/about-creators-hq-1448.webp 1448w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Listen to the city" data-en-alt="Listen to the city" data-es-alt="Escuchar la ciudad" decoding="async" height="1086" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/about-creators-hq-1024.webp" srcset="/assets/opt/about-creators-hq-640.webp 640w, /assets/opt/about-creators-hq-1024.webp 1024w, /assets/opt/about-creators-hq-1448.webp 1448w" width="1448"/></picture>
 <div class="cap">
 <strong>02</strong>
 <span data-en="Find its creators" data-es="Encontrar a sus creadores">Find its creators</span>
 </div>
 </div>
 <div class="tile">
-<img decoding="async" loading="lazy" src="assets/about-connections-hq.png"/>
+<picture><source type="image/avif" srcset="/assets/opt/about-connections-hq-640.avif 640w, /assets/opt/about-connections-hq-1024.avif 1024w, /assets/opt/about-connections-hq-1448.avif 1448w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/about-connections-hq-640.webp 640w, /assets/opt/about-connections-hq-1024.webp 1024w, /assets/opt/about-connections-hq-1448.webp 1448w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Find its creators" data-en-alt="Find its creators" data-es-alt="Encontrar a sus creadores" decoding="async" height="1086" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/about-connections-hq-1024.webp" srcset="/assets/opt/about-connections-hq-640.webp 640w, /assets/opt/about-connections-hq-1024.webp 1024w, /assets/opt/about-connections-hq-1448.webp 1448w" width="1448"/></picture>
 <div class="cap">
 <strong>03</strong>
 <span data-en="Design the connections" data-es="Diseñar las conexiones">Design the connections</span>
 </div>
 </div>
 <div class="tile">
-<img decoding="async" loading="lazy" src="assets/about-experience-hq.png"/>
+<picture><source type="image/avif" srcset="/assets/opt/about-experience-hq-640.avif 640w, /assets/opt/about-experience-hq-1024.avif 1024w, /assets/opt/about-experience-hq-1448.avif 1448w" sizes="(max-width: 700px) 92vw, 560px"/><source type="image/webp" srcset="/assets/opt/about-experience-hq-640.webp 640w, /assets/opt/about-experience-hq-1024.webp 1024w, /assets/opt/about-experience-hq-1448.webp 1448w" sizes="(max-width: 700px) 92vw, 560px"/><img alt="Collection Hosts" data-en-alt="Collection Hosts" data-es-alt="Anfitriones de la Collection" decoding="async" height="1086" loading="lazy" sizes="(max-width: 700px) 92vw, 560px" src="/assets/opt/about-experience-hq-1024.webp" srcset="/assets/opt/about-experience-hq-640.webp 640w, /assets/opt/about-experience-hq-1024.webp 1024w, /assets/opt/about-experience-hq-1448.webp 1448w" width="1448"/></picture>
 <div class="cap">
 <strong>04</strong>
 <span data-en="Build an unrepeatable experience" data-es="Construir una experiencia irrepetible">Build an unrepeatable experience</span>
@@ -4565,19 +4627,19 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 </div>
 </section>
 <section class="split reverse reveal">
-<div class="image" style="background-image:url('assets/about-closing-hq.png')">
+<div class="image" data-bg="/assets/opt/about-closing-hq-1448.webp" data-bg-avif="/assets/opt/about-closing-hq-1448.avif">
 </div>
 <div class="copy">
 <h2 class="display display-md" data-en="The vision begins in SHALIM. Each city makes it unique." data-es="La visión comienza en SHALIM. Cada ciudad la convierte en algo único.">The vision begins in SHALIM.</h2>
 <div>
-<a class="btn" data-en="Discover our Collections" data-es="Descubre nuestras Collections" href="#madrid">Discover our Collections</a>
+<a class="btn" data-en="Discover our Collections" data-es="Descubre nuestras Collections" href="/madrid">Discover our Collections</a>
 </div>
 </div>
 </section>
 </main>
 <main class="route faq-route" data-route="faq">
 <section class="hero faq-hero">
-<div class="bg" data-parallax style="background-image:url('assets/faq-hero-native-hq.jpg')">
+<div class="bg" data-parallax data-bg="/assets/opt/faq-hero-native-hq-764.webp" data-bg-avif="/assets/opt/faq-hero-native-hq-764.avif">
 </div>
 <div class="container hero-content">
 <div class="kicker" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</div>
@@ -4752,29 +4814,29 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 <h2 class="display display-md" data-en="Can't find your answer?" data-es="¿No encuentras tu respuesta?">Can't find your answer?</h2>
 <p class="display" data-en="We're here to help." data-es="Estamos aquí para ayudarte." style="font-size:2rem;color:var(--gold2)">We're here to help.</p>
 <div>
-<a class="btn" data-en="Contact us" data-es="Contacta con nosotros" href="#contact">Contact us</a>
+<a class="btn" data-en="Contact us" data-es="Contacta con nosotros" href="/contact">Contact us</a>
 </div>
 </div>
-<div class="image" style="background-image:url('assets/faq-contact-native-hq.jpg')">
+<div class="image" data-bg="/assets/opt/faq-contact-native-hq-764.webp" data-bg-avif="/assets/opt/faq-contact-native-hq-764.avif">
 </div>
 </section>
 </main>
 <main class="route" data-route="reserve">
 <section class="hero reserve-hero">
-<div class="bg" data-parallax style="background-image:url('assets/reserve-hero-realistic-hq.jpg')">
+<div class="bg" data-parallax data-bg="/assets/opt/reserve-hero-realistic-hq-1600.webp" data-bg-avif="/assets/opt/reserve-hero-realistic-hq-1600.avif">
 </div>
 <div class="container hero-content">
 <div class="kicker" data-en="Priority Access" data-es="Acceso prioritario">Priority Access</div>
 <h1 class="display display-xl" data-en="Choose your SHALIM Collection." data-es="Elige tu SHALIM Collection.">Choose your SHALIM Collection.</h1>
 <p class="lead muted" data-en="Places are limited to 15 guests to protect an intimate, authentic and high-quality experience." data-es="Las plazas están limitadas a 15 personas para proteger una experiencia íntima, auténtica y de alta calidad.">Places are limited to 15 guests.</p>
 <div class="facts">
-<span data-en="▣ Dubai · Later in 2027 · Dates to be announced" data-es="▣ Dubái · Más adelante en 2027 · Fechas por anunciar">▣ Dubai · Later in 2027 · Dates to be announced</span>
 <span data-en="▣ Madrid · 17–23 May 2027" data-es="▣ Madrid · 17–23 mayo 2027">▣ Madrid · 17–23 May 2027</span>
+<span data-en="▣ Dubai · Later in 2027 · Dates to be announced" data-es="▣ Dubái · Más adelante en 2027 · Fechas por anunciar">▣ Dubai · Later in 2027 · Dates to be announced</span>
 <span data-en="◌ 7 days / 6 nights" data-es="◌ 7 días / 6 noches">◌ 7 days / 6 nights</span>
 <span data-en="♧ Max 15" data-es="♧ Máx. 15">♧ Max 15</span>
 <span data-en="◎ International Collection" data-es="◎ Collection internacional">◎ International Collection</span>
 </div>
-<div class="hero-actions"><a class="btn" data-en="Explore Dubai" data-es="Explora Dubái" href="#dubai">Explore Dubai</a><a class="btn" data-en="Explore Madrid" data-es="Explora Madrid" href="#madrid">Explore Madrid</a></div>
+<div class="hero-actions"><a class="btn primary" data-en="Explore Madrid" data-es="Explora Madrid" href="/madrid">Explore Madrid</a><a class="btn" data-en="Explore Dubai" data-es="Explora Dubái" href="/dubai">Explore Dubai</a></div>
 </div>
 <div class="estela">
 <svg preserveaspectratio="none" viewbox="0 0 1440 120">
@@ -4824,10 +4886,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 <div class="fields">
 <div><label class="kicker" data-en="Name" data-es="Nombre" for="pa-name">Name</label><input autocomplete="name" class="input" id="pa-name" name="name" required="" type="text"/></div>
 <div><label class="kicker" data-en="Email" data-es="Email" for="pa-email">Email</label><input autocomplete="email" class="input" id="pa-email" name="email" required="" type="email"/></div>
-<div><label class="kicker" data-en="Country" data-es="País" for="pa-country">Country</label><input autocomplete="country-name" class="input" id="pa-country" name="country" type="text"/></div><div><label class="kicker" data-en="Collection of interest" data-es="Collection de interés" for="pa-collection">Collection of interest</label><select class="input" id="pa-collection" name="collection-interest" required=""><option data-en="The Dubai Collection · Later in 2027 · Dates to be announced" data-es="The Dubai Collection · Más adelante en 2027 · Fechas por anunciar" value="dubai">The Dubai Collection · Later in 2027 · Dates to be announced</option><option data-en="The Madrid Collection · 17–23 May 2027" data-es="The Madrid Collection · 17–23 mayo 2027" value="madrid">The Madrid Collection · 17–23 May 2027</option><option data-en="Both Collections" data-es="Ambas Collections" value="both">Both Collections</option></select></div>
+<div><label class="kicker" data-en="Country" data-es="País" for="pa-country">Country</label><input autocomplete="country-name" class="input" id="pa-country" name="country" type="text"/></div><div><label class="kicker" data-en="Collection of interest" data-es="Collection de interés" for="pa-collection">Collection of interest</label><select class="input" id="pa-collection" name="collection-interest" required=""><option data-en="The Madrid Collection · 17–23 May 2027" data-es="The Madrid Collection · 17–23 mayo 2027" value="madrid">The Madrid Collection · 17–23 May 2027</option><option data-en="The Dubai Collection · Later in 2027 · Dates to be announced" data-es="The Dubai Collection · Más adelante en 2027 · Fechas por anunciar" value="dubai">The Dubai Collection · Later in 2027 · Dates to be announced</option><option data-en="Both Collections" data-es="Ambas Collections" value="both">Both Collections</option></select></div>
 <div><label class="kicker" data-en="Preferred language" data-es="Idioma preferido" for="pa-language">Preferred language</label><select class="input" id="pa-language" name="preferred-language"><option value="English">English</option><option value="Spanish">Español</option><option value="Other" data-en="Other" data-es="Otro">Other</option></select></div>
 <div class="full"><label class="kicker" data-en="What best describes you? (optional)" data-es="¿Qué te describe mejor? (opcional)" for="pa-profile">What best describes you? (optional)</label><select class="input" id="pa-profile" name="profile"><option value="" data-en="Select an option" data-es="Selecciona una opción">Select an option</option><option value="Professional artist" data-en="Professional artist" data-es="Artista profesional">Professional artist</option><option value="Experienced dancer or performer" data-en="Experienced dancer or performer" data-es="Bailarín/a o performer con experiencia">Experienced dancer or performer</option><option value="Creative professional" data-en="Creative professional" data-es="Profesional creativo">Creative professional</option><option value="Arts &amp; culture enthusiast" data-en="Arts &amp; culture enthusiast" data-es="Apasionado/a del arte y la cultura">Arts &amp; culture enthusiast</option><option value="Other" data-en="Other" data-es="Otro">Other</option></select></div>
-<div class="full"><label style="display:flex;gap:10px;align-items:flex-start;color:#aaa;font-size:.85rem"><input name="consent" required="" style="margin-top:4px" type="checkbox"/> <span data-en-html="I agree to receive SHALIM updates about the Collection(s) I select and understand I can unsubscribe at any time. See our &lt;a class='gold' href='/privacy'&gt;Privacy Policy&lt;/a&gt;." data-es-html="Acepto recibir novedades de SHALIM sobre la(s) Collection(s) que seleccione y entiendo que puedo darme de baja en cualquier momento. Consulta nuestra &lt;a class='gold' href='/privacy'&gt;Política de privacidad&lt;/a&gt;.">I agree to receive SHALIM updates about the Collection(s) I select and understand I can unsubscribe at any time. See our <a class="gold" href="/privacy">Privacy Policy</a>.</span></label></div>
+<div class="full"><label style="display:flex;gap:10px;align-items:flex-start;color:#c9c0b1;font-size:.92rem"><input name="consent" required="" style="margin-top:4px" type="checkbox"/> <span data-en-html="I agree to receive SHALIM updates about the Collection(s) I select and understand I can unsubscribe at any time. See our &lt;a class='gold' href='/privacy'&gt;Privacy Policy&lt;/a&gt;." data-es-html="Acepto recibir novedades de SHALIM sobre la(s) Collection(s) que seleccione y entiendo que puedo darme de baja en cualquier momento. Consulta nuestra &lt;a class='gold' href='/privacy'&gt;Política de privacidad&lt;/a&gt;.">I agree to receive SHALIM updates about the Collection(s) I select and understand I can unsubscribe at any time. See our <a class="gold" href="/privacy">Privacy Policy</a>.</span></label></div>
 </div>
 <button class="btn primary" data-en="Register for Priority Access" data-es="Registrarme en el Acceso prioritario" style="margin-top:18px" type="submit">Register for Priority Access</button>
 </form>
@@ -4861,124 +4923,20 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 </div>
 </section>
 </main>
-<main class="route" data-route="youre-in">
-<section class="hero" style="min-height:570px">
-<div class="bg" data-parallax style="background-image:url('assets/youre-in-hero-hq.png')">
-</div>
-<div class="container hero-content">
-<div class="kicker" data-en="You're in" data-es="Ya estás dentro">You're in</div>
-<h1 class="display display-xl" data-en-html="Thank you!&lt;br&gt;&lt;span class='gold'&gt;You're in.&lt;/span&gt;" data-es-html="¡Gracias!&lt;br&gt;&lt;span class='gold'&gt;Ya estás dentro.&lt;/span&gt;">Thank you!<br/>
-<span class="gold">You're in.</span>
-</h1>
-<p class="lead muted" data-en="Your place in The Madrid Collection is confirmed." data-es="Tu plaza en The Madrid Collection está confirmada.">Your place is confirmed.</p>
-</div>
-<div class="estela">
-<svg preserveaspectratio="none" viewbox="0 0 1440 120">
-<defs>
-<lineargradient id="g" x1="0" x2="1">
-<stop offset="0" stop-color="#b87c24">
-</stop>
-<stop offset=".55" stop-color="#ffd06c">
-</stop>
-<stop offset="1" stop-color="#c68a2b">
-</stop>
-</lineargradient>
-</defs>
-<path class="glow" d="M0,85 C180,110 260,25 420,62 C600,103 720,20 880,55 C1040,91 1170,24 1440,68" fill="none" stroke="url(#g)" stroke-width="2.2">
-</path>
-</svg>
-</div>
-</section>
-<section class="section reveal">
-<div class="container">
-<div class="next-box">
-<div class="intro" data-en="What happens next?" data-es="¿Qué pasa ahora?">What happens next?</div>
-<div class="items">
-<div>
-<strong>1. <span data-en="Confirmation email" data-es="Email de confirmación">Confirmation email</span>
-</strong>
-<p class="muted" data-en="You'll receive your booking details." data-es="Recibirás los detalles de tu reserva.">You'll receive your booking details.</p>
-</div>
-<div>
-<strong>2. <span data-en="Save the date" data-es="Guarda la fecha">Save the date</span>
-</strong>
-<p class="muted" data-en="Practical information will arrive as it becomes available." data-es="La información práctica llegará a medida que esté disponible.">Practical information will arrive.</p>
-</div>
-<div>
-<strong>3. <span data-en="Meet your group" data-es="Conoce a tu grupo">Meet your group</span>
-</strong>
-<p class="muted" data-en="Closer to the Collection, we'll introduce your group and confirmed Artists &amp; Creators." data-es="Cuando se acerque la fecha de la Collection, te presentaremos al grupo y a los artistas y creadores confirmados.">We'll introduce your group.</p>
-</div>
-<div>
-<strong>4. <span data-en="The journey begins" data-es="Empieza el viaje">The journey begins</span>
-</strong>
-<p class="muted" data-en="Preparation, announcements, content and clues begin." data-es="Empiezan la preparación, anuncios, contenido y pistas.">Preparation begins.</p>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section class="section compact reveal">
-<div class="container">
-<div class="booking-summary">
-<div class="data">
-<div class="kicker" data-en="Your booking summary" data-es="Resumen de tu reserva">Your booking summary</div>
-<div class="summary-row">
-<span data-en="Collection" data-es="Collection">Collection</span>
-<strong>The Madrid Collection</strong>
-</div>
-<div class="summary-row">
-<span data-en="Edition" data-es="Edición">Edition</span>
-<strong data-en="International Collection" data-es="Collection internacional">International Collection</strong>
-</div>
-<div class="summary-row">
-<span data-en="Dates" data-es="Fechas">Dates</span>
-<strong data-en="17–23 May 2027" data-es="17–23 mayo 2027">17–23 May 2027</strong>
-</div>
-<div class="summary-row">
-<span data-en="Participants" data-es="Participantes">Participants</span>
-<strong>1</strong>
-</div>
-<div class="summary-row">
-<span data-en="Payment" data-es="Pago">Payment</span>
-<strong data-en="Confirmed" data-es="Confirmado">Confirmed</strong>
-</div>
-</div>
-<div class="stationery">
-<div class="envelope">
-</div>
-<div class="welcome-card">Welcome to<br/>SHALIM</div>
-</div>
-</div>
-</div>
-</section>
-<section class="section reveal">
-<div class="container grid two" style="align-items:center">
-<div>
-<h2 class="display display-md" data-en-html="The journey to Madrid&lt;br&gt;has just begun.&lt;br&gt;&lt;span class='gold'&gt;See you soon.&lt;/span&gt;" data-es-html="El viaje a Madrid&lt;br&gt;acaba de empezar.&lt;br&gt;&lt;span class='gold'&gt;Nos vemos pronto.&lt;/span&gt;">The journey to Madrid has just begun.</h2>
-</div>
-<div class="card">
-<div class="kicker" data-en="Need anything?" data-es="¿Necesitas algo?">Need anything?</div>
-<p class="lead">hello@shalim.world</p>
-<p class="muted">@shalimworld</p>
-</div>
-</div>
-</section>
-</main>
 <main class="route" data-route="priority-thanks">
 <section class="hero" style="min-height:540px">
-<div class="bg" data-parallax style="background-image:url('assets/reserve-doorway-hq.png')"></div>
+<div class="bg" data-parallax data-bg="/assets/opt/reserve-doorway-hq-1080.webp" data-bg-avif="/assets/opt/reserve-doorway-hq-1080.avif"></div>
 <div class="container hero-content">
 <div class="kicker" data-en="Priority Access" data-es="Acceso prioritario">Priority Access</div>
 <h1 class="display display-xl" data-en-html="Thank you.&lt;br&gt;&lt;span class='gold'&gt;You're on the list.&lt;/span&gt;" data-es-html="Gracias.&lt;br&gt;&lt;span class='gold'&gt;Ya estás en la lista.&lt;/span&gt;">Thank you.<br/><span class="gold">You're on the list.</span></h1>
 <p class="lead muted" data-en="We'll keep you close to the Collection or Collections you selected as artists, partners, pricing and booking details are confirmed." data-es="Te mantendremos al día sobre la Collection o Collections que hayas seleccionado a medida que se confirmen artistas, colaboradores, precio y detalles de reserva.">We'll keep you close to the Collection or Collections you selected as details are confirmed.</p>
-<div class="hero-actions"><a class="btn primary" data-en="Explore Dubai" data-es="Explora Dubái" href="#dubai">Explore Dubai</a><a class="btn" data-en="Explore Madrid" data-es="Explora Madrid" href="#madrid">Explore Madrid</a></div>
+<div class="hero-actions"><a class="btn primary" data-en="Explore Madrid" data-es="Explora Madrid" href="/madrid">Explore Madrid</a><a class="btn" data-en="Explore Dubai" data-es="Explora Dubái" href="/dubai">Explore Dubai</a></div>
 </div>
 </section>
 </main>
 <main class="route" data-route="collaborate">
 <section class="hero" style="min-height:620px">
-<div class="bg" data-parallax style="background-image:url('assets/about-city-hq.png')"></div>
+<div class="bg" data-parallax data-bg="/assets/opt/about-city-hq-1448.webp" data-bg-avif="/assets/opt/about-city-hq-1448.avif"></div>
 <div class="container hero-content">
 <div class="kicker" data-en="Collaborate with SHALIM" data-es="Colabora con SHALIM">Collaborate with SHALIM</div>
 <h1 class="display display-xl" data-en="Create with us." data-es="Crea con nosotros.">Create with us.</h1>
@@ -5058,9 +5016,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 <h2 data-en="How SHALIM uses them" data-es="Cómo las utiliza SHALIM">How SHALIM uses them</h2>
 <h3 data-en="Essential" data-es="Esenciales">Essential</h3>
 <p data-en="These support core website functions such as language choice and your cookie preferences. They cannot be switched off through our preference panel." data-es="Permiten funciones básicas de la web, como la elección de idioma y tus preferencias de cookies. No pueden desactivarse desde nuestro panel de preferencias.">These support core website functions such as language choice and your cookie preferences.</p>
-<h3 data-en="Analytics" data-es="Analítica">Analytics</h3>
+<h3 id="cookie-analytics-label" data-en="Analytics" data-es="Analítica">Analytics</h3>
 <p data-en="These may help us understand how visitors use the website so we can improve it. They are not currently required for the website to function and will remain off unless enabled and implemented." data-es="Pueden ayudarnos a entender cómo utilizan los visitantes la web para mejorarla. No son necesarias para que la web funcione y permanecerán desactivadas salvo que se habiliten e implementen.">These may help us understand how visitors use the website so we can improve it.</p>
-<h3 data-en="Marketing" data-es="Marketing">Marketing</h3>
+<h3 id="cookie-marketing-label" data-en="Marketing" data-es="Marketing">Marketing</h3>
 <p data-en="These may later be used to measure campaigns or show relevant advertising. They will remain off unless you choose to allow them and SHALIM implements the relevant tools." data-es="Más adelante pueden utilizarse para medir campañas o mostrar publicidad relevante. Permanecerán desactivadas salvo que decidas permitirlas y SHALIM implemente las herramientas correspondientes.">These may later be used to measure campaigns or show relevant advertising.</p>
 </div>
 <div class="legal-block">
@@ -5129,23 +5087,23 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 <div class="container">
 <div class="footer-inner">
 <div>
-<a class="brand brand-logo-link" href="#home" aria-label="SHALIM"><img class="brand-logo" src="assets/shalim-logo-static.png" alt="SHALIM"/></a>
+<a class="brand brand-logo-link" href="/" aria-label="SHALIM"><img class="brand-logo" src="/assets/shalim-logo-static.png" alt="SHALIM" width="830" height="280"/></a>
 <div class="copyright">© 2026 SHALIM.</div>
 </div>
 <nav>
-<a data-en="Home" data-es="Inicio" href="#home">Home</a>
-<a data-en="Collections" data-es="Collections" href="#madrid">Collections</a>
-<a data-en="Philosophy" data-es="Filosofía" href="#philosophy">Philosophy</a>
-<a data-en="About" data-es="Sobre SHALIM" href="#about">About</a>
-<a data-en="FAQ" data-es="Preguntas frecuentes" href="#faq">FAQ</a>
-<a data-en="Priority Access" data-es="Acceso prioritario" href="#reserve">Priority Access</a>
-<a data-en="Collaborate" data-es="Colaborar" href="#collaborate">Collaborate</a>
-<a data-en="Contact" data-es="Contacto" href="#contact">Contact</a>
-<a data-en="Privacy" data-es="Privacidad" href="#privacy">Privacy</a>
-<a data-en="Cookies" data-es="Cookies" href="#cookies">Cookies</a>
+<a data-en="Home" data-es="Inicio" href="/">Home</a>
+<a data-en="Collections" data-es="Collections" href="/madrid">Collections</a>
+<a data-en="Philosophy" data-es="Filosofía" href="/philosophy">Philosophy</a>
+<a data-en="About" data-es="Sobre SHALIM" href="/about">About</a>
+<a data-en="FAQ" data-es="Preguntas frecuentes" href="/faq">FAQ</a>
+<a data-en="Priority Access" data-es="Acceso prioritario" href="/priority-access">Priority Access</a>
+<a data-en="Collaborate" data-es="Colaborar" href="/collaborate">Collaborate</a>
+<a data-en="Contact" data-es="Contacto" href="/contact">Contact</a>
+<a data-en="Privacy" data-es="Privacidad" href="/privacy">Privacy</a>
+<a data-en="Cookies" data-es="Cookies" href="/cookies">Cookies</a>
 <a data-en="Cookie Settings" data-es="Configurar Cookies" href="#" class="cookie-settings-link">Cookie Settings</a>
-<a data-en="Terms" data-es="Términos" href="#terms">Terms</a>
-<a data-en="Legal" data-es="Legal" href="#legal">Legal</a>
+<a data-en="Terms" data-es="Términos" href="/terms">Terms</a>
+<a data-en="Legal" data-es="Legal" href="/legal">Legal</a>
 </nav>
 </div>
 </div>
@@ -5177,14 +5135,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 </div>
 <div class="cookie-row">
 <div><h3 data-en="Analytics" data-es="Analítica">Analytics</h3><p data-en="Helps us understand site use when analytics tools are activated." data-es="Nos ayuda a entender el uso de la web cuando se activen herramientas de analítica.">Helps us understand site use.</p></div>
-<label class="switch"><input id="cookie-analytics" type="checkbox"><span class="slider"></span></label>
+<label class="switch"><input id="cookie-analytics" type="checkbox" aria-labelledby="cookie-analytics-label"><span class="slider"></span></label>
 </div>
 <div class="cookie-row">
 <div><h3 data-en="Marketing" data-es="Marketing">Marketing</h3><p data-en="May be used for campaign measurement or relevant advertising when marketing tools are activated." data-es="Puede utilizarse para medir campañas o publicidad relevante cuando se activen herramientas de marketing.">May be used for campaign measurement.</p></div>
-<label class="switch"><input id="cookie-marketing" type="checkbox"><span class="slider"></span></label>
+<label class="switch"><input id="cookie-marketing" type="checkbox" aria-labelledby="cookie-marketing-label"><span class="slider"></span></label>
 </div>
 <div class="cookie-footer">
-<a class="btn" href="#cookies" id="cookie-policy-link" data-en="Cookie Policy" data-es="Política de Cookies">Cookie Policy</a>
+<a class="btn" href="/cookies" id="cookie-policy-link" data-en="Cookie Policy" data-es="Política de Cookies">Cookie Policy</a>
 <button class="btn primary" id="cookie-save" data-en="Save preferences" data-es="Guardar preferencias">Save preferences</button>
 </div>
 </div>
@@ -5193,13 +5151,13 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 <script>const translations={
   nav:{collections:['Collections','Collections'],philosophy:['Philosophy','Filosofía'],about:['About','Sobre SHALIM'],faq:['FAQ','FAQ'],reserve:['Priority Access','Acceso prioritario']},
 };
-function currentLang(){return localStorage.getItem('shalimLang') || (navigator.language?.toLowerCase().startsWith('es')?'es':'en')}
-function applyLang(lang){localStorage.setItem('shalimLang',lang);document.documentElement.lang=lang;document.querySelectorAll('[data-en]').forEach(el=>{const v=lang==='es'?el.dataset.es:el.dataset.en;if(v!==undefined)el.textContent=v});document.querySelectorAll('[data-en-html]').forEach(el=>{const v=lang==='es'?el.dataset.esHtml:el.dataset.enHtml;if(v!==undefined)el.innerHTML=v});document.querySelectorAll('[data-en-aria-label]').forEach(el=>{const v=lang==='es'?el.dataset.esAriaLabel:el.dataset.enAriaLabel;if(v!==undefined)el.setAttribute('aria-label',v)});document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('active',b.dataset.lang===lang));}
+function currentLang(){const path=location.pathname||'/'; if(path==='/es'||path.startsWith('/es/')) return 'es'; return localStorage.getItem('shalimLang') || (navigator.language?.toLowerCase().startsWith('es')?'es':'en')}
+function applyLang(lang){localStorage.setItem('shalimLang',lang);document.documentElement.lang=lang;document.querySelectorAll('[data-en]').forEach(el=>{const v=lang==='es'?el.dataset.es:el.dataset.en;if(v!==undefined)el.textContent=v});document.querySelectorAll('[data-en-html]').forEach(el=>{const v=lang==='es'?el.dataset.esHtml:el.dataset.enHtml;if(v!==undefined)el.innerHTML=v});document.querySelectorAll('[data-en-aria-label]').forEach(el=>{const v=lang==='es'?el.dataset.esAriaLabel:el.dataset.enAriaLabel;if(v!==undefined)el.setAttribute('aria-label',v)});document.querySelectorAll('[data-en-alt]').forEach(el=>{const v=lang==='es'?el.dataset.esAlt:el.dataset.enAlt;if(v)el.setAttribute('alt',v)});document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('active',b.dataset.lang===lang));}
 document.addEventListener('DOMContentLoaded',()=>{
   applyLang(currentLang());
-  document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>applyLang(b.dataset.lang)));
+  document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{const lang=b.dataset.lang; const next=localizedPath(location.pathname, lang); if(next!==location.pathname) history.pushState({},'', next); applyLang(lang); route();}));
   document.querySelectorAll('.acc-head').forEach(btn=>btn.addEventListener('click',()=>(()=>{const open=btn.closest('.acc-item').classList.toggle('open');btn.setAttribute('aria-expanded',String(open))})()));
-  const m=document.querySelector('.menu-btn'),links=document.querySelector('.nav-links'); if(m&&links)m.onclick=()=>links.classList.toggle('open');
+  const m=document.querySelector('.menu-btn'),links=document.querySelector('.nav-links'); if(m&&links){const setMenu=open=>{links.classList.toggle('open',open);m.setAttribute('aria-expanded',open?'true':'false');}; m.addEventListener('click',()=>setMenu(!links.classList.contains('open'))); m.addEventListener('keydown',e=>{if(e.key==='Escape'){setMenu(false);m.focus();}}); document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){setMenu(false);m.focus();}}); links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));}
 });
 
 
@@ -5214,32 +5172,107 @@ function shalimInstantScrollToTop(){
    else root.style.removeProperty('scroll-behavior');
  });
 }
+const PATH_ROUTES={madrid:'madrid',dubai:'dubai','priority-access':'reserve',privacy:'privacy',philosophy:'philosophy',about:'about',faq:'faq',cookies:'cookies',legal:'legal',terms:'terms',contact:'contact',collaborate:'collaborate'};
+const ROUTE_PATH={home:'/',madrid:'/madrid',dubai:'/dubai',reserve:'/priority-access',privacy:'/privacy',philosophy:'/philosophy',about:'/about',faq:'/faq',cookies:'/cookies',legal:'/legal',terms:'/terms',contact:'/contact',collaborate:'/collaborate','priority-thanks':'/priority-access'};
+const ROUTE_TITLE={
+ en:{home:'SHALIM — The Madrid Collection, 17–23 May 2027',madrid:'The Madrid Collection — 17–23 May 2027 | SHALIM',dubai:'The Dubai Collection — Later in 2027 | SHALIM',reserve:'Priority Access | SHALIM',privacy:'Privacy Policy | SHALIM',philosophy:'Philosophy | SHALIM',about:'About SHALIM',faq:'FAQ | SHALIM',cookies:'Cookies | SHALIM',legal:'Legal | SHALIM',terms:'Terms | SHALIM',contact:'Contact | SHALIM',collaborate:'Collaborate with SHALIM','priority-thanks':"You're on the list | SHALIM"},
+ es:{home:'SHALIM — The Madrid Collection, 17–23 mayo 2027',madrid:'The Madrid Collection — 17–23 mayo 2027 | SHALIM',dubai:'The Dubai Collection — Más adelante en 2027 | SHALIM',reserve:'Acceso prioritario | SHALIM',privacy:'Política de privacidad | SHALIM',philosophy:'Filosofía | SHALIM',about:'Sobre SHALIM',faq:'Preguntas frecuentes | SHALIM',cookies:'Cookies | SHALIM',legal:'Legal | SHALIM',terms:'Términos | SHALIM',contact:'Contacto | SHALIM',collaborate:'Colabora con SHALIM','priority-thanks':'Ya estás en la lista | SHALIM'}
+};
+const ROUTE_DESC={
+ en:'SHALIM creates small-group immersive Collections around the world, connecting art, artists, culture and human connection. Upcoming Collections: Madrid, 17–23 May 2027, and Dubai, later in 2027 with dates to be announced.',
+ es:'SHALIM crea Collections inmersivas en grupos pequeños por el mundo, conectando arte, artistas, cultura y conexión humana. Próximas Collections: Madrid, 17–23 mayo 2027, y Dubái, más adelante en 2027, con fechas por anunciar.'
+};
+function localizedPath(pathname, lang){
+  let path=pathname||'/';
+  const spanish=path==='/es'||path.startsWith('/es/');
+  const bare=spanish?(path.replace(/^\/es/,'')||'/'):path;
+  if(lang==='es') return bare==='/'?'/es/':'/es'+bare;
+  return bare||'/';
+}
+function pathState(pathname){
+  let path=(pathname||location.pathname||'/').replace(/\/+$/,'')||'/';
+  let forcedLang=null;
+  if(path==='/es'||path.startsWith('/es/')){forcedLang='es'; path=path.replace(/^\/es/,'')||'/';}
+  const seg=path.replace(/^\//,'').split('/')[0];
+  return {forcedLang, route: path==='/'?'home':(PATH_ROUTES[seg]||null), path};
+}
+function paintBg(el){
+  if(!el||el.dataset.bgOn||!el.dataset.bg) return;
+  const existing=getComputedStyle(el).backgroundImage;
+  if(existing && existing!=='none'){el.dataset.bgOn='1'; return;}
+  const webp=el.dataset.bg, avif=el.dataset.bgAvif;
+  el.style.backgroundImage=avif?`image-set(url("${avif}") type("image/avif"), url("${webp}") type("image/webp"))`:`url("${webp}")`;
+  el.dataset.bgOn='1';
+}
+function paintRouteImages(routeEl){
+  if(!routeEl) return;
+  routeEl.querySelectorAll('.bg, .hero [data-bg], section.hero [data-bg]').forEach(paintBg);
+  const rest=[...routeEl.querySelectorAll('[data-bg]')].filter(el=>!el.dataset.bgOn);
+  if(!rest.length) return;
+  if(!('IntersectionObserver' in window)){rest.forEach(paintBg); return;}
+  const io=new IntersectionObserver((entries)=>{entries.forEach(en=>{if(en.isIntersecting){paintBg(en.target); io.unobserve(en.target);}})},{rootMargin:'240px'});
+  rest.forEach(el=>io.observe(el));
+}
+function updateSharing(target, lang){
+  const titles=ROUTE_TITLE[lang]||ROUTE_TITLE.en;
+  document.title=titles[target]||titles.home;
+  const desc=ROUTE_DESC[lang]||ROUTE_DESC.en;
+  const md=document.querySelector('meta[name="description"]'); if(md) md.setAttribute('content', desc);
+  const bare=(ROUTE_PATH[target]||'/');
+  const localized=localizedPath(bare, lang);
+  const canon=document.querySelector('link[rel="canonical"]');
+  if(canon) canon.href='https://shalim.world'+(localized==='/'?'/':localized);
+}
 function route(){
- const requested=(location.hash||'#home').slice(1);
- const key=requested==='youre-in'?'reserve':requested;
- if(requested==='youre-in') history.replaceState(null,'','#reserve');
+ const fromPath=pathState();
+ let requested=(location.hash||'').replace(/^#/,'');
+ if(requested==='youre-in'){history.replaceState(null,'', localizedPath('/priority-access', currentLang())); requested='reserve';}
+ if(!requested) requested=fromPath.route||'home';
+ const key=requested;
  const anchor=document.getElementById(key);
  const parent=anchor?.closest('.route');
  const direct=[...document.querySelectorAll('.route')].find(x=>x.dataset.route===key);
  const target=parent?.dataset.route||(direct?key:'home');
+ let activeEl=null;
  document.querySelectorAll('.route').forEach(x=>{
    const active=x.dataset.route===target;
    x.style.display=active?'block':'none';
    x.classList.toggle('route-active',false);
-   if(active) requestAnimationFrame(()=>requestAnimationFrame(()=>x.classList.add('route-active')));
+   if(active){activeEl=x; x.id='content'; requestAnimationFrame(()=>requestAnimationFrame(()=>x.classList.add('route-active')));}
+   else if(x.id==='content') x.removeAttribute('id');
  });
- document.querySelectorAll('.nav-links a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+target));
+ paintRouteImages(activeEl);
+ const want=ROUTE_PATH[target]||'/';
+ document.querySelectorAll('.nav-links a').forEach(a=>{
+   const href=a.getAttribute('href')||'';
+   a.classList.toggle('active', href===want || href===localizedPath(want,'es') || href==='#'+target);
+ });
  document.querySelector('.nav-links')?.classList.remove('open');
-
- // A hash that names a route is a page change and must always begin at the top.
- // A real element id (for example #itinerary) remains a genuine in-page anchor.
- if(anchor){
+ updateSharing(target, document.documentElement.lang==='es'?'es':'en');
+ if(anchor && anchor.closest('.route')===activeEl && !direct){
    requestAnimationFrame(()=>anchor.scrollIntoView({block:'start'}));
  }else{
    shalimInstantScrollToTop();
  }
 }
 window.addEventListener('hashchange',route);
+window.addEventListener('popstate',route);
+document.addEventListener('click',function(e){
+  const a=e.target.closest('a[href]');
+  if(!a||a.target==='_blank'||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey) return;
+  const href=a.getAttribute('href');
+  if(!href||href.startsWith('#')||href.startsWith('mailto:')||href.startsWith('tel:')) return;
+  let url;
+  try{url=new URL(href, location.origin);}catch(err){return;}
+  if(url.origin!==location.origin) return;
+  const info=pathState(url.pathname);
+  if(!info.route && info.path!=='/') return;
+  e.preventDefault();
+  const dest=(document.documentElement.lang==='es' && !info.forcedLang) ? localizedPath(url.pathname,'es') : url.pathname;
+  history.pushState({},'', dest+url.search+url.hash);
+  if(info.forcedLang) applyLang(info.forcedLang);
+  route();
+}, true);
 document.addEventListener('DOMContentLoaded',route);
 window.addEventListener('pageshow',()=>{
  if(!document.getElementById((location.hash||'#home').slice(1))) shalimInstantScrollToTop();
@@ -5374,10 +5407,24 @@ document.addEventListener('DOMContentLoaded',()=>{
   const analytics=document.getElementById('cookie-analytics');
   const marketing=document.getElementById('cookie-marketing');
   function getPrefs(){try{return JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){return null}}
+  function loadAnalytics(){
+    // GA4 can be added here later. It must stay inside this function so it never loads before analytics consent.
+    // Example: if(window.SHALIM_GA_MEASUREMENT_ID){ /* load gtag.js */ }
+  }
+  function loadMarketing(){
+    if(document.getElementById('hs-script-loader')) return;
+    const s=document.createElement('script');
+    s.id='hs-script-loader';
+    s.async=true;
+    s.defer=true;
+    s.src='https://js.hs-scripts.com/247541836.js';
+    document.head.appendChild(s);
+  }
   function applyPrefs(prefs){
     document.documentElement.dataset.analyticsConsent=prefs?.analytics?'granted':'denied';
     document.documentElement.dataset.marketingConsent=prefs?.marketing?'granted':'denied';
-    // Future analytics/marketing scripts should only initialise when these values are granted.
+    if(prefs?.analytics) loadAnalytics();
+    if(prefs?.marketing) loadMarketing();
   }
   function save(prefs){localStorage.setItem(KEY,JSON.stringify({...prefs,essential:true,updatedAt:new Date().toISOString()}));applyPrefs(prefs);banner?.classList.remove('show');closePanel();}
   function openPanel(){
@@ -5395,7 +5442,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     document.getElementById('cookie-close')?.addEventListener('click',closePanel);
     document.querySelectorAll('.cookie-settings-link,#open-cookie-settings-page').forEach(el=>el.addEventListener('click',(e)=>{e.preventDefault();openPanel()}));
     document.getElementById('cookie-policy-link')?.addEventListener('click',closePanel);
-    panel?.addEventListener('click',(e)=>{if(e.target===panel)closePanel()});
+    panel?.addEventListener('click',(e)=>{if(e.target===panel)closePanel()}); document.addEventListener('keydown',e=>{if(e.key==='Escape'&&panel?.classList.contains('show'))closePanel();});
   });
 })();
 </script>
@@ -6455,7 +6502,11 @@ document.addEventListener('DOMContentLoaded',()=>{
       const payload={};
       formData.forEach((value,key)=>{ payload[key]=String(value); });
       payload.siteLanguage=lang;
-      try{sessionStorage.setItem('shalimPriorityCollection',payload['collection-interest']||'');}catch(e){}
+      try{
+        const stored=JSON.parse(sessionStorage.getItem('shalimAttribution')||'{}')||{};
+        ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','referrer'].forEach(k=>{if(stored[k]) payload[k]=stored[k];});
+        sessionStorage.setItem('shalimPriorityCollection',payload['collection-interest']||'');
+      }catch(e){}
 
       try{
         // Keep Netlify Forms as a best-effort record when it is enabled on the project.
@@ -6493,6 +6544,17 @@ document.addEventListener('DOMContentLoaded',()=>{
 
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setupPriorityAccessForm);
   else setupPriorityAccessForm();
+})();
+</script>
+<script id="shalim-attribution">
+(function(){
+  const KEY='shalimAttribution';
+  const params=new URLSearchParams(location.search);
+  let stored={};
+  try{stored=JSON.parse(sessionStorage.getItem(KEY)||'{}')||{};}catch(e){stored={};}
+  ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(k=>{const v=params.get(k); if(v) stored[k]=v;});
+  if(document.referrer && !stored.referrer) stored.referrer=document.referrer;
+  try{sessionStorage.setItem(KEY, JSON.stringify(stored));}catch(e){}
 })();
 </script>
 </body>

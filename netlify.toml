@@ -1,4 +1,87 @@
 [build]
-  command = "rm -rf dist && mkdir -p dist && cp -R index.html privacy assets dist/"
+  command = "rm -rf dist && mkdir -p dist && cp index.html 404.html robots.txt sitemap.xml favicon.ico apple-touch-icon.png icon.svg icon-32.png dist/ && cp -R assets dist/"
   publish = "dist"
   functions = "netlify/functions"
+
+# Real paths for the single-page site. Hash links keep working in the page.
+# Unknown paths fall through to 404.html. Do not add a catch-all rewrite.
+[[redirects]]
+  from = "/es"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/es/*"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/madrid"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/dubai"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/priority-access"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/privacy"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/philosophy"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/about"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/faq"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/cookies"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/legal"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/terms"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/contact"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/collaborate"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' 'unsafe-inline' https://js.hs-scripts.com https://js.hs-analytics.net https://js.hs-banner.com https://js.hsadspixel.net https://js.hscollectedforms.net https://js.usemessages.com https://js.hubspot.com https://*.hubspot.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.hubspot.com https://*.hsforms.com https://track.hubspot.com; font-src 'self' data:; connect-src 'self' https://*.hubspot.com https://*.hsforms.com https://*.hs-analytics.net https://*.hscollectedforms.net https://*.hs-banner.com https://*.hsadspixel.net; frame-src https://*.hubspot.com https://*.hsforms.com; worker-src 'self' blob:"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+    X-Frame-Options = "DENY"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

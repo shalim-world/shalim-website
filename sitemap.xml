@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://shalim.world/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalim.world/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shalim.world/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shalim.world/"/>
+  </url>
+  <url>
+    <loc>https://shalim.world/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalim.world/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shalim.world/es/"/>
+  </url>
+  <url>
+    <loc>https://shalim.world/madrid</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalim.world/madrid"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shalim.world/es/madrid"/>
+  </url>
+  <url>
+    <loc>https://shalim.world/es/madrid</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalim.world/madrid"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shalim.world/es/madrid"/>
+  </url>
+  <url>
+    <loc>https://shalim.world/dubai</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalim.world/dubai"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shalim.world/es/dubai"/>
+  </url>
+  <url>
+    <loc>https://shalim.world/es/dubai</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalim.world/dubai"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shalim.world/es/dubai"/>
+  </url>
+  <url>
+    <loc>https://shalim.world/priority-access</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalim.world/priority-access"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shalim.world/es/priority-access"/>
+  </url>
+  <url>
+    <loc>https://shalim.world/es/priority-access</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalim.world/priority-access"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shalim.world/es/priority-access"/>
+  </url>
+  <url>
+    <loc>https://shalim.world/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalim.world/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shalim.world/es/privacy"/>
+  </url>
+  <url>
+    <loc>https://shalim.world/es/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalim.world/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shalim.world/es/privacy"/>
+  </url>
+</urlset>
