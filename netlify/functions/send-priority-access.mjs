@@ -12,9 +12,9 @@ const HUBSPOT_FORM_GUID = "47d0bce7-bc92-4487-aeb5-377cff2f427a";
 const HUBSPOT_TIMEOUT_MS = 5000;
 
 const HUBSPOT_COLLECTION = {
-  dubai: { location: "Dubai", target: "The Dubai Collection (15–21 Mar 2027)", edition: "" },
+  dubai: { location: "Dubai", target: "The Dubai Collection (later in 2027, dates to be announced)", edition: "" },
   madrid: { location: "Madrid", target: "The Madrid Collection (May 2027)", edition: "Madrid" },
-  both: { location: "Both/Other", target: "The Dubai Collection (15–21 Mar 2027); The Madrid Collection (May 2027)", edition: "Madrid" },
+  both: { location: "Both/Other", target: "The Dubai Collection (later in 2027, dates to be announced); The Madrid Collection (May 2027)", edition: "Madrid" },
 };
 
 function brisbaneDate() {
@@ -27,9 +27,9 @@ function brisbaneDate() {
 // optional country, target_collection, hs_language and marketing_consent.
 // Only these are sent. edition_interest exists as a property but is not on the form.
 const HUBSPOT_TARGET_COLLECTION = {
-  dubai: "The Dubai Collection · 15–21 March 2027",
+  dubai: "The Dubai Collection · Later in 2027 · Dates to be announced",
   madrid: "The Madrid Collection · 17–23 May 2027",
-  both: "The Dubai Collection · 15–21 March 2027; The Madrid Collection · 17–23 May 2027",
+  both: "The Dubai Collection · Later in 2027 · Dates to be announced; The Madrid Collection · 17–23 May 2027",
 };
 
 // Site language choice -> HubSpot hs_language code. Unknown choices are omitted.
@@ -154,9 +154,9 @@ function collectionDetails(value = "") {
   const key = String(value).trim().toLowerCase();
   if (key === "dubai") return {
     key: "dubai",
-    ownerLabel: "The Dubai Collection — 15–21 March 2027",
+    ownerLabel: "The Dubai Collection — Later in 2027, dates to be announced",
     enTitle: "The Dubai Collection", esTitle: "The Dubai Collection",
-    enDates: "15–21 March 2027", esDates: "15–21 marzo 2027",
+    enDates: "Later in 2027 · Dates to be announced", esDates: "Más adelante en 2027 · Fechas por anunciar",
     enPlace: "Dubai", esPlace: "Dubái",
   };
   if (key === "both") return {
@@ -164,8 +164,8 @@ function collectionDetails(value = "") {
     ownerLabel: "Both Collections — Dubai + Madrid",
     enTitle: "The Dubai Collection and The Madrid Collection",
     esTitle: "The Dubai Collection y The Madrid Collection",
-    enDates: "Dubai · 15–21 March 2027  |  Madrid · 17–23 May 2027",
-    esDates: "Dubái · 15–21 marzo 2027  |  Madrid · 17–23 mayo 2027",
+    enDates: "Dubai · Later in 2027 · Dates to be announced  |  Madrid · 17–23 May 2027",
+    esDates: "Dubái · Más adelante en 2027 · Fechas por anunciar  |  Madrid · 17–23 mayo 2027",
     enPlace: "Dubai and Madrid", esPlace: "Dubái y Madrid",
   };
   return {
