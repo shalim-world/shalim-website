@@ -1,3 +1,4 @@
 [build]
-  publish = "."
+  command = "rm -rf dist && mkdir -p dist && cp -R index.html privacy assets dist/"
+  publish = "dist"
   functions = "netlify/functions"
